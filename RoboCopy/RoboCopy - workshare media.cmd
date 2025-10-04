@@ -1,0 +1,1 @@
+robocopy D:\WorkShare\ z:\WorkShare\  *.bmp *.png *.jpg *.mov *.avi *.wav *.mp4 *.mp3 *.divx *.vob /MIR /S /V /LOG:".\robocopyWorkShare.log" /MON:1 /R:10 /W:30 /xd "Pictures with Consent" "Logos"

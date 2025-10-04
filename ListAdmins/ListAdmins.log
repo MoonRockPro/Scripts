@@ -1,0 +1,6469 @@
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEBLDHOST03\Ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPARG01\ceadmin
+CAG\Server Administrators
+CEDAPPARG01\Webadmin
+CAG\saceauto
+CEDAPPARG01\DWEXE
+CEDAPPARG01\caunint
+CAG\ZMT0090
+CAG\AAM0016
+CAG\ZNR0002
+CAG\ZMR0009
+CAG\ZSS0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPBMC01\Ceadmin
+CAG\Server Administrators
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPBMC02\ceadmin
+CAG\Server Administrators
+CAG\sabmcadm
+CAG\ajk0154
+CAG\agk0001
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPBMC03\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPBNK01\Ceadmin
+CAG\Server Administrators
+CAG\cesatrecs
+CAG\ZKM0002
+CAG\ZTH0006
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPCRAN02\Ceadmin
+CAG\Server Administrators
+CAG\ACE-Cranberry Admins
+CAG\ACC-Web Infrastructure
+CEDAPPCRAN02\SAP_DCOM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPCRS01\ceadmin
+CAG\Server Administrators
+CEDAPPCRS01\webspeed
+CEDAPPCRS01\caunint
+CAG\saccaqas
+CAG\saccaprod
+CAGQA\sawebspeed
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPDTT02\ceadmin
+CAG\Server Administrators
+CAG\ZNR0002
+CAG\ZAD0055
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPLAB01\ceadmin
+CAG\Server Administrators
+CAG\salabor
+CAG\sacondirect
+CAG\CESACAUNINT
+CAG\CFLIT
+CAG\ACC-Web Infrastructure
+CEDAPPLAB01\redprairie
+CAG\ZSS0003
+CAG\yrl0024
+CAG\YBN0018
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPLIMS01\ceadmin
+CAG\Server Administrators
+CEDAPPLIMS01\caunint
+CAG\
+CAG\SAPDLdev
+CAG\
+CAG\XCC0042
+CAG\ZML0164
+CAG\ZEC0058
+CAG\YKG0034
+CAG\ZMW0197
+CAG\salimsdev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPLIMS02\ceadmin
+CAG\Server Administrators
+CAG\salimsdev
+CAG\ATS0147
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPLIMS03\ceadmin
+CAG\Server Administrators
+CAG\salimsdev
+CAG\ATS0147
+CAG\ZGK0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPODS01\ceadmin
+CAG\Server Administrators
+CAG\Cag_Enterprise_Admins
+CAG\000040AC
+CEDAPPODS01\caunint
+CAG\0000F48D
+CEDAPPODS01\hodprod
+CEDAPPODS01\hodqas
+S-1-5-21-203837754-2088124403-618671499-2566
+S-1-5-21-203837754-2088124403-618671499-2565
+CAG\sasql
+CEDAPPODS01\db2admin
+CAG\sahodqas
+CAG\sahodprod
+CAG\SACAScheduler
+CAG\sahoddev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPODS02\ceadmin
+CAG\Server Administrators
+CEDAPPODS02\caunint
+CEDAPPODS02\db2admin
+CAG\
+CAG\
+CAG\saceauto
+CAG\sahodqas
+CAG\sahoddev
+CAG\ZAL0012
+CAG\
+CAG\ACC-ODS
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPPORT01\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\Server Administrators
+CAG\DEVPORTAL
+CAG\PTPORTALDEV
+CAG\00008024
+CEDAPPPORT01\caunint
+CAG\sapttracker
+CAG\ACC-Web Infrastructure
+CAG\sacwcqas
+CAG\sacwcprod
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPRES01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\
+CAG\YMK0004
+CAG\ZMT0090
+CAG\SAREALESTATE
+CEDAPPRES01\caunint
+CAG\ZSR0002
+CAG\ZJS0005
+CAG\ZJS0020
+CAG\ZBB0167
+CAG\
+CAG\ZRW0171
+CAG\ZBB0160
+CAG\ZHL0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPRMS01\ceadmin
+CAG\Server Administrators
+CAG\sarmsdev
+CAG\ATS0147
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPSCT01\Ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDAPPWCE01\ceadmin
+CAG\Server Administrators
+CAG\
+CAG\ZLF0049
+CAG\
+CAG\ZRR0013
+CAG\ZLJ0065
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDCSQ01\Ceadmin
+CAG\Server Administrators
+CAG\sasql
+CAG\ACC-SqlServAdmin
+CAG\AJM0014
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDCSQ02\Ceadmin
+CAG\Server Administrators
+CAG\sasql
+CAG\ACC-SqlServAdmin
+CAG\AJM0014
+CAG\ZAC0001
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDDB201\Ceadmin
+CAG\Server Administrators
+CEDDB201\db2admnu
+CEDDB201\db2reptu
+CAG\ZLF0002
+CEDDB201\db2admin
+CAG\ZLF0063
+CAG\sasql
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDDB202\ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CEDDB202\db2admin
+CAG\
+CEDDB202\ASEREPL
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDDB202-1\Ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CEDDB202-1\db2admin
+CEDDB202-1\db2admnu
+CEDDB202-1\Db2updtu
+CEDDB202-1\Db2reptu
+CEDDB202-1\AseDb2CK
+CEDDB202-1\db2utest
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST01\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST02\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST03\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST04\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST05\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST06\ceadmin
+CAG\Server Administrators
+cag\savcenter
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST07\ceadmin
+CAG\Server Administrators
+cag\savcenter
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST08\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST09\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+CAG\AKC0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDHOST10\ceadmin
+CAG\Server Administrators
+cag\savcenter
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEDSQL01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-2110
+CAG\Server Administrators
+CAG\sasql
+CAG\ACC-SqlServAdmin
+CAG\hdxprod
+CAG\hdxqas
+CAG\hniprod
+CAG\hniqas
+CAG\hqlprod
+CAG\hqlqas
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEDSQL02\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-2110
+CEDSQL02\caunint
+CEDSQL02\db2admin
+CEDSQL02\sacascheduler
+CAG\Server Administrators
+CAG\sasql
+CAG\hdxqas
+CAG\hdxprod
+CAG\hniqas
+CAG\hniprod
+CAG\hqlqas
+CAG\hqlprod
+CAG\sahdxprod
+CAG\sahdxqas
+CAG\ACC-SqlServAdmin
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDSQL03\ceadmin
+CAG\ACC-SqlServAdmin
+CEDSQL03\db2admin
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\sasql
+CAG\hqlqas
+CAG\hqlprod
+CAG\hniqas
+CAG\hniprod
+CAG\hdxqas
+CAG\hdxprod
+CAG\AAM0016
+CAG\ATS0147
+CAG\ZCM0069
+CAGQA\
+CAG\YRS0005
+CAG\ZHG0024
+CAG\ZSK0098
+CAG\AMF0075
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDSQL04\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\sasql
+CAG\SAApprova
+CAG\ZTS0147
+CAG\ZMR0009
+CAG\
+CAG\ANW0006
+CAG\ADP0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDSQLCYB01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\CC CEPSQLCYB01 DB Al
+S-1-5-21-203837754-2088124403-618671499-2110
+HWFOODS\
+CEDSQLCYB01\db2admin
+CAG\CEawsadmin
+CAG\CEawsmanager
+CAG\zsr0023
+CEDSQLCYB01\metroadmin
+CAG\Server Administrators
+CAG\sasql
+CAG\sametro
+CAG\awsmanager
+CAG\awsadmin
+CAG\ACC-SqlServAdmin
+CAG\00002FAB
+CAG\0000376D
+CEDSQLCYB01\caunint
+CAG\sahcyqas
+CAG\ZJB0041
+CAG\ZRV0008
+CAG\sahlgprod
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDSQLLAB01\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\Cag_Enterprise_Admins
+CAG\sasql
+CAG\salabor
+CAG\YBN0018
+CAG\ZSK0098
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CAG\ACC-CEAdmins
+CAG\DEVPORTAL
+CAG\StellDEV
+CAG\Stellprod
+CAG\StellQA
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDSYSTST01\ceadmin
+CAG\Server Administrators
+CAG\Cag_Enterprise_Admins
+CAG\sacondirect
+CAG\satac
+CAG\ZJB0013
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPARM01\ceadmin
+CAG\Server Administrators
+CAG\YNM0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPCAR01\ceadmin
+CAG\Server Administrators
+CEDVAPPCAR01\caunint
+CAG\ZSS0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPCRSN01\ceadmin
+CAG\Server Administrators
+cag\sacecrs
+CEDVAPPCRSN01\caunint
+CAG\saccaqas
+CAG\saccaprod
+CAG\saccadev
+CAG\ATS0147
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPCRY01\Administrator
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+cag\sacrystal
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPEIR01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ZJS0020
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPFNET01\Ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\sasql
+CAG\ACC-SqlServAdmin
+CAG\SAP8Admin
+CAG\AMN0001
+CAG\AEL0041
+CAG\ABL0070
+CAG\
+CAG\acc-FileNet-CEAdmin
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPFNET02\Ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CEDVAPPFNET02\fnsw
+CAG\sap8admin
+CAG\AMN0001
+CAG\AEL0041
+CAG\abl0070
+CAG\
+CAG\ADB0252
+CAG\ZCB0222
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPIDM01\ceadmin
+CAG\Server Administrators
+CAG\
+CAG\ZBB0167
+CAG\ACC-Web Infrastructure
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPIMG01\Ceadmin
+CAG\Server Administrators
+CAG\ZMN0001
+CAG\ACC-SqlServAdmin
+CEDVAPPIMG01\db2admin
+CAG\AEL0041
+CAG\ADB0252
+CAG\ABL0070
+CAG\ZNK0029
+CAG\ZEL0041
+CAG\ZDB0252
+CAG\ZBL0070
+CAG\ZDE0072
+CAG\ZCB0222
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPKRC01\ceadmin
+CAG\Server Administrators
+CAG\ACE-TimeAtt Admin
+CAG\SAKronosConnect
+CEDVAPPKRC01\caunint
+CAG\sakroqas
+CAG\sakroprod
+CAG\sakrodev
+CAG\ZSS0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPMQL01\Ceadmin
+CAG\Server Administrators
+CAG\ZAS0001
+CEDVAPPMQL01\mquser
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPOMNI01\Ceadmin
+CAG\Server Administrators
+CAG\ZMD0170
+CAG\fiocr
+CAG\ZJS0057
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPPTS01\ceadmin
+CAG\Server Administrators
+CAG\sacepts
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPRSK01\ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\ZHG0024
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPSAA01\ceadmin
+CAG\Server Administrators
+CEDVAPPSAA01\caunint
+CAG\SASAAqas
+CAG\SASAAprod
+CAG\SASAAdev
+CAG\ZDM0244
+CAG\ACE-SSAAAdmin
+CAG\ATS0147
+CAG\ZSS0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPSAP01\Ceadmin
+CAG\Server Administrators
+CAG\sanucleus
+CEDVAPPSAP01\EHSADMIN
+CEDVAPPSAP01\IGSADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPSDS01\ceadmin
+CAG\Server Administrators
+CEDVAPPSDS01\caunint
+CAG\ATS0147
+CAG\sasdsqas
+CAG\sasdsprod
+CAG\SASDSdev
+CAG\XCC0019
+CAG\ZSS0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPSTLNT01\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\sastlnt
+CAG\StellQA
+CAG\Stellprod
+CAG\StellDEV
+CAG\sastlntdev1
+CAG\sastlntdev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPTMX01\ceadmin
+CAG\Server Administrators
+CAG\
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPTWZ01\ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CAG\
+CAG\ZRA0010
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPWKR01\ceadmin
+CAG\Server Administrators
+CAG\sawalker
+CAG\YZZ0035
+CAG\YZZ0034
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVAPPWLD01\ceadmin
+CAG\Server Administrators
+CAG\sacewld
+CAG\ZAG0121
+CAG\YRS0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVBMCMS01\ceadmin
+CAG\Server Administrators
+cag\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVBMCRT01\ceadmin
+CAG\Server Administrators
+CAG\ZTS0147
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVBMCRT02\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVBMCWEB01\ceadmin
+CAG\Server Administrators
+CAG\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVFILPS01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVHYPPR01\ceadmin
+CAG\Server Administrators
+CAG\ZSY0023
+CAG\ZSR0002
+CAG\ZJP0197
+CAG\cesahypadmin
+CAG\ZLF0063
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVNOTAPP01\Administrator
+CEDVNOTAPP01\ceadmin
+CAG\Server Administrators
+CEDVNOTAPP01\db2admin
+CAG\ZLF0002
+CAG\YTK0006
+CAG\ZJC0019
+CEDVNOTAPP01\ytk0006
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVNOTAPP02\ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CEDVNOTAPP02\db2admin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVRFLOG01\ceadmin
+CAG\Server Administrators
+CAG\zlf0002
+CEDVRFLOG01\db2admin
+CEDVRFLOG01\caunint
+CAG\YTK0006
+CAG\SARLGdev
+CAG\ZJC0019
+CAG\YIB0005
+CAG\
+CAG\YPF0006
+CAG\ZLF0063
+CAG\ZSH0171
+CAG\YTL0025
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSQL02\ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\sasql
+CAG\ZLF0002
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSQL03\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSQL05\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSQLRSAS01\ceadmin
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\sasql
+CAG\ACC-SqlServAdmin
+CAG\ACC-Web Infrastructure
+CAG\ZTT0032
+CAG\SAApprova
+CEDVSQLRSAS01\SAPServerUser
+CAG\YJT0001
+CAG\ZMS0026
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSQLRSAS02\ceadmin
+CAG\Server Administrators
+CAG\sasql
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSYS02\ceadmin
+CAG\Server Administrators
+cag\sasql
+CEDVSYS02\caunint
+CEDVSYS02\caunint1
+CAG\ACC-CAUAdmins
+CAG\ZGF0001
+CEDVSYS02\CMDev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSYS03\ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\sasql
+CAG\zss0003
+CEDVSYS03\caunint3
+CAG\ACC-CAUAdmins
+CAG\ZGF0001
+CEDVSYS03\CASchedDev
+CEDVSYS03\CACMDev
+CEDVSYS03\CMDev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSYS06\ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\sasql
+CAG\ZSS0003
+CEDVSYS06\caunint
+CEDVSYS06\caunint6
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSYS09\ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\sasql
+CEDVSYS09\caunint
+CEDVSYS09\caunint9
+CAG\ACC-CAUAdmins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVSYS10\ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\sasql
+CAG\ZSS0003
+CEDVSYS10\caunint
+CEDVSYS10\caunint10
+CAG\ZGF0001
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBAIS01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBAPV01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ZMR0009
+cag\saapprova
+CAG\sasql
+CEDVWEBAPV01\Administrator
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBCIN01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZRR0011
+CAG\ats0147
+CEDVWEBCIN01\serveradmin
+CAG\
+CAG\ZJH0018
+CAG\ZDM0244
+CAG\ZCD0086
+CAG\ZLF0063
+CAG\ALF0063
+CEDVWEBCIN01\ASPNET
+CEDVWEBCIN01\VUSR_CEDVWEBCIN01
+CEDVWEBCIN01\SQLDebugger
+CAG\ZCL0008
+CAG\zra0010
+CEDVWEBCIN01\webadmin
+CAG\saiusr
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBCYB01\ceadmin
+CAG\Domain Admins
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBERM01\ceadmin
+CAG\Server Administrators
+CAG\ats0147
+CAG\ZHG0024
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBFDS01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ACE-FFGDailySalesAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBFFG01\ceadmin
+CAG\Server Administrators
+cag\sasql
+CAG\ACC-SqlServAdmin
+CAG\ACC-Web Infrastructure
+CAG\ACE-FFGDevSrvAdmin
+cag\ZDM0244
+cag\ZGO0013
+CAG\ZAC0111
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBFFM01\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\
+CAG\ZJH0018
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBFNET01\ceadmin
+CAG\ZMN0001
+CAG\Server Administrators
+CAG\ZBL0070
+CAG\ZLF0063
+CEDVWEBFNET01\ASPNET
+CAG\SAIUSR
+CAG\ZEL0041
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBFNET02\ceadmin
+CAG\ZBL0070
+CAG\Server Administrators
+CAG\ZDB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBFNET03\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\AMN0001
+CAG\ael0041
+CAG\abl0070
+CAG\ZMN0001
+CAG\ZEL0041
+CAG\ZBL0070
+CAG\ZLF0049
+CAG\ZHL0003
+CAG\SAP8Admin
+CAG\
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBFRM01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+cag\saffgfrm
+CAG\ZGO0013
+CAG\ZAC0111
+CAG\XCC0046
+CAG\ZJH0018
+cag\zcd0086
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBMIR01\ceadmin
+CAG\Server Administrators
+CAG\
+CEDVWEBMIR01\caunint
+CAG\samirdev
+CAG\ATS0147
+CAG\ZMH0216
+CAG\ZCM0069
+CAG\ZCL0008
+CAG\
+CAG\ACE-MIRAdmins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBSAP01\ceadmin
+CAG\Server Administrators
+CAG\sanucleus
+CEDVWEBSAP01\itsadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBTDI01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ZLF0063
+CAG\testdirector_dev
+CAG\ZLF0002
+CAG\ZMR0009
+CAG\ZLJ0065
+CAG\zra0010
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBTRD01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+cag\cesaweblog
+CAG\ZRA0010
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWEBTWZ01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ZRA0010
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWTSAIS01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWTSCFF01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+CEDVWTSCFF01\Ctx_SmaUser
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWTSCFL01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+CAG\YRL0024
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWTSCFL02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWTSLOG02\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\ZLF0002
+CEDVWTSLOG02\db2admin
+CAG\ZJC0019
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWTSPHR02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDVWTSSCT02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWEB01\ceadmin
+CAG\Server Administrators
+CAG\Cag_Enterprise_Admins
+CAG\cesacedweb01
+CEDWEB01\IDMLog
+CAG\ACC-Web Infrastructure
+CAG\ZMN0001
+CAG\ZBL0070
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWEB04\ceadmin
+CEDWEB04\db2admin
+CAG\SAIUSR
+CEDWEB04\mtsuser
+CAG\Server Administrators
+CEDWEB04\SMSCliSvcAcct&
+CAG\ACC-Web Infrastructure
+CAG\00003927
+CAG\000040AC
+CAG\SACEMOMACT
+CAG\ZDF0017
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWEB06\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZBM0010
+CAG\ZRA0010
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWEB09\ceadmin
+CAG\ACC-CEAdmins
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-203837754-2088124403-618671499-512
+CAG\SAIUSR
+CEDWEB09\IUSR_CCIIS01TST
+CAG\ACC-Web Infrastructure
+S-1-5-21-2057967664-1122922102-1543859470-3812
+CEDWEB09\ITSadm
+CEDWEB09\caunint
+CAG\SACAScheduler
+CAG\Domain Users
+CEDWEB09\mr2l
+CAG\Domain Admins
+CAG\ZSS0003
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWEBBMC01\ceadmin
+CAG\SMSClient_007
+CAG\SMSClient_006
+CAG\SMSClient_005
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\Server Administrators
+CAG\SASMS
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWEBBMC02\ceadmin
+CAG\SMSClient_007
+CAG\SMSClient_006
+CAG\SMSClient_005
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\Server Administrators
+CAG\SASMS
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWEBPDK01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\sapdkdev
+cag\saiusr
+CAG\ACC-Web Infrastructure
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWEBPS01\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Server Administrators
+CAG\SA_Centra
+CEDWEBPS01\IWAM_CEDWEBPS01
+CAG\0000296F
+CAG\AMS0239
+CAG\ACC-Web Infrastructure
+CAG\0002714A
+CAG\00053F81
+CAG\ZRA0010
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSGL01\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSLOG01\ccadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSODM01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+CAG\ZRA0010
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSOFA01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Server Administrators
+CAG\SACEMOMACT
+CEDWTSOFA01\SMSCliSvcAcct&
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSORA03\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Server Administrators
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSORA04\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Server Administrators
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSSAP02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSSAP03\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSSAP04\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSSAP05\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEDWTSSAP06\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CELDFSTEST01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CELDFSTEST02\ceadmin
+CAG\Server Administrators
+CAG\ZSG0009
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0125SMS01\ceadmin
+CAG\svc_backup
+CAG\ZNW0006
+CAG\ZCM0001
+CAG\SMSCPR
+CAG\sasms
+CAG\SMSLAN
+CAG\ADP0015
+CAG\CHNPVBKP01$
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0442SMS01\ceadmin
+CAG\SASMS
+CAG\ZCM0001
+CAG\ZNW0006
+CAG\SMSCPR
+CAG\SMSLAN
+CAG\ADP0015
+CAG\ABT0008
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0457SMS01\aa7a
+CAG\ZNW0006
+CAG\ZCM0001
+CAG\SMSCPR
+CAG\SASMS
+CAG\SMSLAN
+CAG\ADP0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0457SMS02\ceadmin
+CAG\ZCM0001
+CAG\ZNW0006
+CAG\SMSCPR
+CAG\SASMS
+CAG\SMSLAN
+CAG\ADP0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0465SMS01\AA7A
+CAG\ZNW0006
+CAG\ZCM0001
+CAG\SMSPATCH
+CAG\SMSLAN
+CAG\SMSCPR
+CAG\SASMS
+CAG\CEPVAPPSUS01$
+NT AUTHORITY\SYSTEM
+CAG\samom
+CAG\ZLF0063
+CAG\AJB0441
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0465SMS02\ceadmin
+CEP0465SMS02\SMSCliToknLocalAcct&
+CAG\znw0006
+CAG\ZCM0001
+CAG\SMSCPR
+CAG\sasms
+CAG\SMSLAN
+CAG\ADP0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0465SMS03\ceadmin
+CAG\ZNW0006
+CAG\ZCM0001
+CAG\SMSCPR
+CAG\sasms
+CAG\SMSLAN
+CAG\ADP0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0465SMS04\AA7A
+CAG\ZNW0006
+CAG\ZCM0001
+CAG\SMSLAN
+CAG\SMSCPR
+CAG\SASMS
+CAG\Domain Admins
+CAG\ZBP0086
+CAG\TSM1
+CAG\ADP0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP0984SMS01\ceadmin
+CAG\ZNW0006
+CAG\ZCM0001
+CAG\SMSCPR
+CAG\SASMS
+CAG\SMSLAN
+CAG\ADP0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEP1054SMS01\ceadmin
+CAG\sasms
+CAG\ZNW0006
+CAG\ZCM0001
+CAG\SMSCPR
+CAG\SMSLAN
+CAG\ADP0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPADAM01\ceadmin
+CAG\Server Administrators
+CAG\SAADAM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPADAM02\ceadmin
+CAG\Server Administrators
+CAG\saadam
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPADAM03\ceadmin
+CAG\Server Administrators
+CAG\saadam
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPADS01\ceadmin
+CAG\Server Administrators
+CEPADS01\ecmtest
+CEPADS01\IUSR_CEPADS01
+CAG\ACC-LANAdmins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPARCS01\ceadmin
+CAG\Server Administrators
+CAG\ZML0164
+CAG\ACC-SqlServAdmin
+CEPAPPARCS01\armuser
+CAG\sasensory
+CAG\ATS0147
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPARG01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CEPAPPARG01\webadmin
+CEPAPPARG01\DWEXE
+CEPAPPARG01\caunint
+CAG\sacasprod
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPARM01\ceadmin
+CAG\Server Administrators
+CAG\YNM0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPBES01\Ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPBLKICE01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Inet services Team
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPBMC01\ceadmin
+CAG\Server Administrators
+CAG\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPBMC02\ceadmin
+CAG\Server Administrators
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPBMC04\Ceadmin
+CAG\Server Administrators
+CAG\SABMCADM
+CAG\AJB0014
+CAG\AGK0001
+CAG\YKM0060
+CEPAPPBMC04\oracleadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPBNK01\ceadmin
+CAG\Server Administrators
+CAG\cesatrecs
+CEPAPPBNK01\caunint
+CEPAPPBNK01\CBTUAT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCES01\Ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCGF01\ceadmin
+CAG\Server Administrators
+CEPAPPCGF01\caunint
+CAG\sahlgprod
+CAG\ZCN0014
+CAG\YSU0007
+CAG\YSG0016
+CAG\YIB0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCGF02\ceadmin
+CAG\Server Administrators
+CEPAPPCGF02\caunint
+CAG\sahlgprod
+CAG\zcn0014
+CAG\ysu0007
+CAG\YSG0016
+CAG\YIB0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCGF03\ceadmin
+CAG\Server Administrators
+CEPAPPCGF03\caunint
+CAG\sahlgprod
+CAG\ZCN0014
+CAG\YSU0007
+CAG\YSG0016
+CAG\YIB0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCRAN01\Ceadmin
+CAG\Server Administrators
+CAG\AMR0009
+CAG\sasql
+CAG\ACC-SqlServAdmin
+CAG\ACC-CPR_Database_Admin
+CAG\YJD0060
+CAG\YJB0153
+CAG\ATS0147
+CEPAPPCRAN01\SAP_DCOM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCRAN02\Ceadmin
+CAG\Server Administrators
+CAG\YJD0060
+CAG\sasql
+CAG\ACC-SqlServAdmin
+CAG\ACC-CPR_Database_Admin
+CEPAPPCRAN02\SAP_DCOM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCRS01\ceadmin
+CAG\Server Administrators
+CAG\sawebspeed
+CEPAPPCRS01\caunint
+CAG\saccaqas
+CAG\saccaprod
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCRY01\ceadmin
+CAG\Server Administrators
+CAG\sacrystal
+CAG\sacceqas
+CAG\sacceprod
+CEPAPPCRY01\caunint
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCRY02\ceadmin
+CAG\Server Administrators
+CAG\sacrystal
+CAG\sacceqas
+CAG\sacceprod
+CEPAPPCRY02\caunint
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCRY05\ceadmin
+CAG\Server Administrators
+cag\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPCRY06\ceadmin
+CAG\Server Administrators
+cag\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPDIR01\ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+cag\saibmdir
+CAG\ZHL0002
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPDSV01\Ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPFNET01\Ceadmin
+CAG\Server Administrators
+cag\sap8admin
+CAG\AMN0001
+cag\AEL0041
+cag\ABL0070
+CAG\ZLF0063
+CAG\ATS0147
+CAG\ZMR0009
+CAG\
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPFNET02\Ceadmin
+CAG\Server Administrators
+CAG\sap8admin
+CAG\abl0070
+CAG\AMN0001
+CAG\ael0041
+CAG\ZLF0063
+CEPAPPFNET02\fnsw
+CAG\
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPHR01\ceadmin
+CAG\Server Administrators
+CAG\YZZ0030
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPIMG01\ceadmin
+CEPAPPIMG01\db2admin
+CEPAPPIMG01\caunint
+CEPAPPIMG01\cimprod
+CEPAPPIMG01\cimqas
+CAG\ACC-SqlServAdmin
+CEPAPPIMG01\ciwqas
+CEPAPPIMG01\ciwprod
+CAG\ZBL0070
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\ACC-CEAdmins
+CAG\SACAScheduler
+CAG\zss0003
+CAG\ZDB0252
+CAG\ZMN0001
+CAG\ZEL0041
+CAG\saciwprod
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLAB01\ceadmin
+CAG\Server Administrators
+CAG\salabor
+CAG\sacondirect
+CAG\CESACAUNINT
+CAG\CFLIT
+CAG\ACC-Web Infrastructure
+CAG\saceauto
+CAG\YRL0024
+CAG\YBN0018
+CEPAPPLAB01\IUSR_CEPAPPLAB01
+CAG\YSD0016
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLAB02\ceadmin
+CAG\Server Administrators
+CAG\YSD0016
+CAG\ACC-Web Infrastructure
+CAG\salabor
+CAG\sacondirect
+CAG\saceauto
+CAG\CFLIT
+CAG\CESACAUNINT
+CEPAPPLAB02\RPService
+CEPAPPLAB02\IUSR_CEPAPPLAB02
+CAG\CESACONDIR
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLIMS01\ceadmin
+CAG\Server Administrators
+CEPAPPLIMS01\caunint
+CAG\SAPDLprod
+CAG\XCC0043
+CAG\ZML0164
+CAG\ZEC0058
+CAG\YKG0034
+CAG\ZMW0197
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLIMS02\Ceadmin
+CAG\Server Administrators
+CAG\ZPS0088
+CAG\salimsdev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLIMS03\Ceadmin
+CAG\Server Administrators
+CAG\ZPS0088
+CAG\salimsdev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLIMS04\Ceadmin
+CAG\Server Administrators
+CAG\ZPS0088
+CAG\salimsdev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLIMS05\Ceadmin
+CAG\Server Administrators
+CAG\ZPS0088
+CAG\salimsdev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLIMS06\Ceadmin
+CAG\Server Administrators
+CAG\ZPS0088
+CAG\salimsdev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPLIMS07\Ceadmin
+CAG\Server Administrators
+CAG\ZPS0088
+CAG\salimsdev
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CAG\ACC-LANSvcs
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPNAS02\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPODS01\ceadmin
+CAG\Server Administrators
+CAG\Cag_Enterprise_Admins
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CEPAPPODS01\caunint
+CEPAPPODS01\sacascheduler
+CAG\SACAScheduler
+CEPAPPODS01\hodprod
+CEPAPPODS01\hodqas
+CAG\sasql
+CEPAPPODS01\db2admin
+S-1-5-21-203837754-2088124403-618671499-2565
+S-1-5-21-203837754-2088124403-618671499-2566
+CAG\sahodqas
+CAG\sahodprod
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPODS02\ceadmin
+CAG\Server Administrators
+CEPAPPODS02\caunint
+CAG\
+CAG\sahodqas
+CAG\sahodprod
+CAG\sahoddev
+CAG\
+CAG\ZLF0002
+CEPAPPODS02\db2admin
+CAG\ZAL0012
+CAG\
+CAG\ACC-ODS
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPPORT01\ceadmin
+CAG\Server Administrators
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\PRDPORTAL
+CAG\PTPORTAL
+CAG\sasql
+CAG\sapttracker
+CEPAPPPORT01\caunint
+CAG\sacwcqas
+CAG\sacwcprod
+CAG\ACC-Web Infrastructure
+CAG\ZDR0138
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPSCC01\ceadmin
+CEPAPPSCC01\sasccsbkup
+CEPAPPSCC01\NGenDesign
+CEPAPPSCC01\NGenDist
+CEPAPPSCC01\NGenSys
+CAG\Server Administrators
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPSCC02\ceadmin
+CEPAPPSCC02\sasccsbkup
+CEPAPPSCC02\NGenDesign
+CEPAPPSCC02\NGenDist
+CEPAPPSCC02\NGenSys
+CAG\Server Administrators
+CAG\sasccsbkup
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPSCT01\ceadmin
+CAG\Server Administrators
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPSGU03\ceadmin
+CAG\Server Administrators
+CEPAPPSGU03\caunint
+CAG\ACC-SqlServAdmin
+CEPAPPSGU03\db2admin
+CAG\ZDF0017
+CAG\zss0003
+CAG\sahzdqas
+CAG\sahzdprod
+CAG\sahsaqas
+CAG\sahsaprod
+CAG\sahqgqas
+CAG\sahqgprod
+CAG\sahniqas
+CAG\sahniprod
+CAG\sahdxqas
+CAG\sahdxprod
+CAG\sahadqas
+CAG\sahadprod
+CAG\hsaqas
+CAG\hsaprod
+CAG\hqgqas
+CAG\hqgprod
+CAG\hniqas
+CAG\hniprod
+CAG\hadqas
+CAG\hadprod
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPSIM01\ceadmin
+CAG\Server Administrators
+CAG\sasql
+CAG\InsightMgr
+CEPAPPSIM01\InsightMgr
+CEPAPPSIM01\LNSS_MONITOR_USR
+CAG\ACC-LANAdmins
+CAG\ZRH0176
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPSPNT01\Ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPSPNT02\Ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPSPS01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+cag\SASharepoint
+CAG\sasql
+CAG\saceauto
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPTPQ01\Ceadmin
+CAG\Server Administrators
+CAG\ats0147
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPTRD01\Ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPTRND01\ceadmin
+CAG\Server Administrators
+CAG\ZJB0014
+CAG\ats0011
+CAG\ajb0014
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPTRND02\ceadmin
+CAG\Server Administrators
+CEPAPPTRND02\IUSR_CEPAPPTRND02
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPTSM04\Ceadmin
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPTWZ01\ceadmin
+CAG\Server Administrators
+CAG\ZRA0010
+CAG\ZLF0002
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPVCENTR01\ceadmin
+CAG\Server Administrators
+cag\savcenter
+CAG\ACC-SqlServAdmin
+cag\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPAPPVIS01\ceadmin
+CAG\Server Administrators
+CAG\savis
+CAG\sabmc
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPBES01\ceadmin
+CAG\Server Administrators
+CAG\SABBES
+CAG\saextcag
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPBMCMS01\ceadmin
+CAG\Server Administrators
+cag\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPBMCRT01\ceadmin
+CAG\Server Administrators
+CAG\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPBMCRT02\Ceadmin
+CAG\Server Administrators
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPBMCWEB01\Ceadmin
+CAG\Server Administrators
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPBUSSAP01\Ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+cag\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPBUSSAP02\Ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+cag\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPCPMGMT\ceadmin
+CAG\Server Administrators
+CAG\Domain Admins
+CEPCPMGMT\fnet
+CAG\ACC-Inet services Team
+CAG\ZMT0002
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPCSQ01\Ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\sasql
+CAG\ACC-CPR_Database_Admin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPCSQ02\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\ACC-CPR_Database_Admin
+CAG\sasql
+CAG\zsg0009
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPDB201\Ceadmin
+CAG\Server Administrators
+CEPDB201\db2admnu
+CAG\ZLF0002
+CEPDB201\db2admin
+CAG\ZLF0063
+CAG\ACC-SqlServAdmin
+CEPDB201\db2reptu
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPDB202\ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CEPDB202\db2admin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPDB202-1\Ceadmin
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\ZLF0002
+CEPDB202-1\db2admin
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPDRVS01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEMC01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEPEMC01\eccadmin
+CAG\Domain Admins
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEMC02\ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEPEMC02\eccadmin
+CAG\
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEMC03\ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEPEMC03\eccadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEMC04\ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEPEMC04\eccadmin
+CAG\ZSG0009
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEMC05\ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEPEMC05\eccadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEMC06\ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEPEMC06\eccadmin
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEMC07\ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEPEMC07\eccadmin
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+CAG\ACC-Storage Admins
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\Server Administrators
+CAG\cesaweblog
+CAG\ACE-ENS
+CAG\saceauto
+CAG\ACC-Storage Admins
+CAG\ZSG0009
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+S-1-5-21-643127982-910442530-1544898942-512
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-2057967664-1122922102-1543859470-512
+S-1-5-21-203837754-2088124403-618671499-2268
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+S-1-5-21-643127982-910442530-1544898942-512
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-2057967664-1122922102-1543859470-512
+S-1-5-21-203837754-2088124403-618671499-2268
+CAG\sasql
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CAG\ACC-Web Infrastructure
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+S-1-5-21-643127982-910442530-1544898942-512
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-2057967664-1122922102-1543859470-512
+S-1-5-21-203837754-2088124403-618671499-2268
+CAG\cesaweblogs
+CAG\Server Administrators
+CAG\sastlnt
+CAG\sastlntqa
+CAG\sastlntdev
+CAG\AVB0020
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CAG\cesaweblogs
+CAG\sastlnt
+CAG\sastlntqa
+CAG\sastlntdev
+CAG\AVB0020
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEXTENDER01\ceadmin
+CAG\Server Administrators
+CAG\cesaxtender
+CAG\ZJT0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEXTENDER02\ceadmin
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+CAG\cesaxtender
+CAG\Server Administrators
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPEXTENDER03\ceadmin
+CAG\Server Administrators
+CAG\cesaxtender
+CAG\ZJT0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPFACIL01\administrator
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\Server Administrators
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPFAX\ceadmin
+CAG\safaxsys
+CEPFAX\db2admin
+CAG\E2KID Global IDs
+CAG\samom
+CAG\saextcag
+CAG\SMSClient_007
+CAG\SMSClient_006
+CAG\SMSClient_005
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPFAX01\ceadmin
+CAG\safaxsys
+CAG\E2KID Global IDs
+CAG\saextcag
+CAG\AKB0002
+CAG\samom
+CAG\SMSClient_007
+CAG\SMSClient_006
+CAG\SMSClient_005
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPFAX02\ceadmin
+CAG\safaxsys
+CAG\E2KID Global IDs
+CAG\saextcag
+CAG\AKB0002
+CAG\samom
+CAG\SMSClient_007
+CAG\SMSClient_006
+CAG\SMSClient_005
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+CAG\Server Administrators
+CAG\saceauto
+CAG\sacluster
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+CAG\Server Administrators
+CAG\saceauto
+CAG\sacluster
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+CAG\Server Administrators
+CAG\saceauto
+CAG\sacluster
+CAG\sacrystaltst
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPFILCLS01\ceadmin
+CAG\Server Administrators
+CAG\cesacluster
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPFILCLS02\ceadmin
+CAG\Server Administrators
+CAG\cesacluster
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPFTP01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Inet services Team
+CAG\CESAAUTO
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPFTP02\ceadmin
+CAG\Server Administrators
+CAG\ACC-Inet services Team
+CAG\CESAAUTO
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHOST01\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHOST02\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHOST03\ceadmin
+CAG\Server Administrators
+cag\savcenter
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHOST04\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHOST05\ceadmin
+CAG\Server Administrators
+cag\savcenter
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHOST06\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHOST07\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHYPANL01\ceadmin
+CAG\Server Administrators
+CAG\sahypkpiadmin
+CAG\ZSY0023
+CAG\ZTS0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHYPPR01\ceadmin
+CAG\Server Administrators
+CAG\cesahypadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHYPPR02\ceadmin
+CAG\Server Administrators
+CAG\cesahypadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPHYPPR03\ceadmin
+CAG\Server Administrators
+CAG\cesahypadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPINETRPT01\ceadmin
+CAG\Server Administrators
+CAG\sasql
+CAG\ZLF0002
+CAG\ACC-Inet services Team
+CAG\zmt0002
+CAG\adr0166
+CAG\ACC-SqlServAdmin
+CAG\ACC-CPR_Database_Admin
+CAG\ZSK0098
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPIVRSEN01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-2095
+CAG\Server Administrators
+CAG\sasensory
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPMIIS01\ceadmin
+CAG\Server Administrators
+cag\samiis
+cag\sa_MIIS_sync
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPMIIS02\ceadmin
+CAG\Server Administrators
+CAG\samiis
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPMOMMS02\Ceadmin
+CAG\Server Administrators
+CAG\SACEMOMDAS
+CAG\SACEMOMACT
+CEPMOMMS02\caunint
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPMOMMS03\Ceadmin
+CAG\Server Administrators
+CAG\SACEMOMDAS
+CAG\SACEMOMACT
+CEPMOMMS03\caunint
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPMOMMS04\Ceadmin
+CAG\Server Administrators
+CAG\SACEMOMDAS
+CAG\SACEMOMACT
+CEPMOMMS04\caunint
+CAG\
+CAG\ACE-MOMSYSTEM
+CAG\ACE-MOMConfgAdms
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPMOMRPT01\ceadmin
+CAG\Server Administrators
+CAG\SACEMOMDAS
+CAG\SACEMOMACT
+CAG\ACE-MOMConfgAdms
+CAG\ZLF0002
+CAG\AAM0016
+CAG\ZLF0063
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPMOMSQL02\ceadmin
+CAG\Server Administrators
+CAG\SACEMOMDAS
+CAG\SACEMOMACT
+CAG\ACE-MOMConfgAdms
+CAG\ZLF0002
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+CAG\ZSG0009
+CAG\Server Administrators
+CAG\saceauto
+CAG\sacluster
+CAG\sacrystaltst
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+CAG\Server Administrators
+CAG\saceauto
+CAG\sacluster
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\ACC-Storage Admins
+CAG\Server Administrators
+CAG\sacluster
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPNETIQ01\ceadmin
+CAG\
+CAG\Server Administrators
+CAG\ACC-Inet services Team
+CAG\ZMT0002
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPNMB01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\Server Administrators
+CAG\Exchange Administrators
+CAG\saextcag
+CAG\E2KID Global IDs
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPNOTAPP06\ceadmin
+CAG\Server Administrators
+CEPNOTAPP06\db2admin
+CAG\Domain Admins
+CAG\E2KID Global IDs
+CAG\ZDD0012
+CEPNOTAPP06\caunint
+CAG\alf0002
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPPRTSAP01\ceadmin
+CAG\ACC-CEAdmins
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-643127982-910442530-1544898942-512
+CAG\ACC-LANAdmins
+CAG\Server Administrators
+CAG\XCC0012
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPREPSCC01\ceadmin
+CAG\Server Administrators
+CEPREPSCC01\sasccsbkup
+CEPREPSCC01\NGenSys
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPRFLOG01\ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CEPRFLOG01\db2admin
+CAG\YTK0006
+CEPRFLOG01\caunint
+CAG\SARLGprod
+CAG\ZLF0063
+CAG\ZJC0019
+CAG\YIB0005
+CAG\YPF0006
+CAG\sasql
+CAG\ZGK0001
+CAG\ACC-CPR_Database_Admin
+CAG\ZSH0171
+CAG\YTL0025
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQL01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-2110
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+CAG\SA_Centra
+CAG\ACC-SqlServAdmin
+CAG\sasql
+CAG\hdxprod
+CAG\hdxqas
+CAG\hniprod
+CAG\hniqas
+CAG\hqlprod
+CAG\hqlqas
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQL02\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-203837754-2088124403-618671499-2110
+S-1-5-21-591814303-2102659500-618671499-1770
+CEPSQL02\caunint
+CEPSQL02\db2admin
+CEPSQL02\hdxprod
+CEPSQL02\hdxqas
+CEPSQL02\hniprod
+CEPSQL02\hniqas
+CEPSQL02\hqlprod
+CEPSQL02\hqlqas
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+CAG\ACC-SqlServAdmin
+CAG\ACC-CAUAdmins
+CAG\SACAScheduler
+CAG\sasql
+CAG\00003767
+CAG\hdxprod
+CAG\hdxqas
+CAG\hniprod
+CAG\hniqas
+CAG\hqlprod
+CAG\hqlqas
+CAG\sahniqas
+CAG\sahniprod
+CAG\sahdxprod
+CAG\sahdxqas
+CAG\sahqlprod
+CAG\sahqlqas
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQL03\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CEPSQL03\db2admin
+CAG\Domain Admins
+CAG\ACC-CEAdmins
+CAG\sasql
+CAG\hqlqas
+CAG\hqlprod
+CAG\hniqas
+CAG\hniprod
+CAG\hdxqas
+CAG\hdxprod
+CAG\SASharePoint
+CAG\SABBES
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQL06\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\Server Administrators
+CAG\00083E5F
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQLAPV01\ceadmin
+CAG\Server Administrators
+cag\sasql
+CAG\ACC-SqlServAdmin
+CAG\ZMR0009
+cag\SAApprova
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQLBWRPT01\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\ACC-Web Infrastructure
+cag\sasql
+CAG\ALF0063
+CEPSQLBWRPT01\ASPNET
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQLCYB01\ceadmin
+CAG\ACC-CEAdmins
+CAG\ACC-SqlServAdmin
+CEPSQLCYB01\db2admin
+CAG\Server Administrators
+CAG\sametro
+CAG\awsmanager
+CAG\awsadmin
+CAG\Domain Admins
+CAG\sasql
+CAG\CC CEPSQLCYB01 DB Al
+CAG\SASMS
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQLIMA01\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\sasql
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQLLAB01\ceadmin
+CAG\Server Administrators
+CAG\Cag_Enterprise_Admins
+CAG\sasql
+CAG\salabor
+CAG\ACC-SqlServAdmin
+CAG\
+CAG\YBN0018
+CAG\YRL0024
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQLLBV01\ceadmin
+CAG\Server Administrators
+CAG\sasql
+CAG\saceauto
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSQLRSAS01\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+cag\sasql
+CAG\ZDC0002
+CAG\
+CAG\
+CAG\ZHG0024
+CAG\ACC-CPR_Database_Admin
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\Server Administrators
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Stellprod
+S-1-5-21-203837754-2088124403-618671499-2268
+CAG\saceauto
+CAG\ACC-Storage Admins
+CAG\satrend
+CAG\PTPORTAL
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSYS04\ceadmin
+CEPSYS04\caunint
+CAG\ACC-CAUAdmins
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\ACC-CEAdmins
+CEPSYS04\ntaprod
+CEPSYS04\ntaqas
+S-1-5-21-203837754-2088124403-618671499-2110
+CAG\sasql
+CAG\Server Administrators
+CAG\CESACAU4
+CAG\ACC-Domain Admins
+CAG\SACAScheduler
+CAG\Domain Admins
+CAG\ZGF0001
+CAG\sactuprod
+CAG\0001DE67
+CAG\ZGM0004
+CAG\00001B49
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSYS06\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\ACC-CEAdmins
+CAG\ACC-CAUAdmins
+CEPSYS06\caunint
+CAG\SACAScheduler
+CAG\Server Administrators
+CAG\ZSS0003
+CAG\00001B43
+CAG\CESACAU6
+CAG\Domain Admins
+CEPSYS06\SeverityPropagation
+CAG\sactuprod
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSYS07\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\ACC-CEAdmins
+CAG\ACC-CAUAdmins
+CEPSYS07\caunint
+CEPSYS07\SeverityPropagation
+CAG\SACAScheduler
+CAG\00001B49
+CAG\Server Administrators
+CAG\CESACAU7
+CAG\ZCO0021
+CAG\sactuprod
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSYS08\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-2065
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\ACC-CEAdmins
+CAG\ACC-CAUAdmins
+CEPSYS08\caunint
+CEPSYS08\SeverityPropagation
+CAG\SACAScheduler
+CAG\CESACAUNINT
+CAG\Server Administrators
+CAG\CESACAU8
+CAG\sabmc
+CAG\00000484
+CAG\00000482
+CAG\Domain Admins
+CAG\ZGF0001
+CAG\sactuprod
+CEPSYS08\CACMDev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSYS09\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\ACC-CEAdmins
+S-1-5-21-203837754-2088124403-618671499-2065
+CAG\ACC-CAUAdmins
+CEPSYS09\caunint
+CEPSYS09\SeverityPropagation
+CAG\Server Administrators
+CAG\SACAScheduler
+S-1-5-21-203837754-2088124403-618671499-2523
+CAG\CESACAU9
+CAG\Domain Admins
+CAG\sactuprod
+CAG\ZMR0009
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSYS10\ceadmin
+CAG\ACC-CEAdmins
+CAG\ACC-CAUAdmins
+CEPSYS10\caunint
+CAG\Server Administrators
+CAG\SACAScheduler
+CAG\cesacau10
+CEPSYS10\SeverityPropagation
+CAG\zco0021
+CAG\ZGF0001
+CAG\sactuprod
+CAG\ZGM0004
+CAG\ACC-SqlServAdmin
+CAG\ZSK0098
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPSYS11\ceadmin
+CAG\ACC-CAUAdmins
+CEPSYS11\caunint
+CEPSYS11\SeverityPropagation
+CAG\SACAScheduler
+CAG\Server Administrators
+CAG\CESACAU11
+CEPSYS11\bmcadm
+CAG\sactuprod
+CAG\ZCO0021
+CEPSYS11\PATROLINT
+CAG\SABMCADM
+CAG\ZTS0006
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPTAC01\ceadmin
+CAG\Server Administrators
+CAG\satac
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPTMCM01\ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CAG\AJH0266
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPTSMEDN01\ceadmin
+CAG\Server Administrators
+CEPTSMEDN01\storageadmin
+CAG\ZBM0003
+CAG\ZJC0012
+CAG\APS-PS Admins
+CAG\
+CAG\ZAC0001
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPCERT01\ceadmin
+CAG\Server Administrators
+CAG\ZMT0002
+CAG\zjw0006
+CAG\SACERTSRV
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPCRY01\ceadmin
+CAG\Server Administrators
+CAG\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPCRY02\ceadmin
+CAG\Server Administrators
+cag\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPEIR01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ZJS0020
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPFMP01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPFNET03\Ceadmin
+CAG\Server Administrators
+CAG\SASQL
+CAG\SAP8Admin
+CAG\abl0070
+CAG\AMN0001
+CAG\AEL0041
+CAG\
+CAG\ALF0063
+CAG\ACC-SqlServAdmin
+CAG\ZBL0070
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPIDM01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZBB0167
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPIMG01\ceadmin
+CAG\ZMN0001
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\ZDB0252
+CAG\ADB0252
+CEPVAPPIMG01\caunint
+CAG\saciwprod
+CAG\SACAScheduler
+CAG\db2admin
+CAG\ZNK0029
+CAG\ZEL0041
+CAG\ZDE0072
+CAG\ZBL0070
+CAG\zcb0222
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPKRC01\ceadmin
+CAG\Server Administrators
+CAG\sakroqas
+CAG\sakroprod
+CAG\sakrodev
+CAG\sakronosconnect
+CAG\ACE-TimeAtt Admin
+CEPVAPPKRC01\caunint
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPMQA01\Ceadmin
+CAG\Server Administrators
+CAG\patrol
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPMQL01\ceadmin
+CAG\Server Administrators
+CEPVAPPMQL01\mquser
+CAG\ZAS0001
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPOMNI01\Ceadmin
+CAG\Server Administrators
+CAG\ZMD0170
+CAG\fiocr
+CAG\ZJS0057
+CAG\ZDC0015
+CAG\ADC0015
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPPTS01\ceadmin
+CAG\Server Administrators
+CAG\sacepts
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPRSK01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPSDS01\ceadmin
+CAG\Server Administrators
+CAG\sasdsqas
+CAG\sasdsprod
+CAG\SASDSdev
+CAG\sacrystal
+CAG\ATS0147
+CEPVAPPSDS01\caunint
+CAG\xcc0021
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPSTLNT01\ceadmin
+CAG\Server Administrators
+CAG\sastlnt
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPSTLNT02\ceadmin
+CAG\Server Administrators
+cag\sastlnt
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPSTLNT03\ceadmin
+CAG\Server Administrators
+CAG\sastlnt
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPSUS01\Ceadmin
+CAG\Server Administrators
+CAG\ACM0001
+CAG\SMSPATCH
+CAG\SMSLAN
+CAG\ZNW0006
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPVOI01\ceadmin
+CAG\Server Administrators
+CEPVAPPVOI01\IUSR_CEPVAPPVOI01
+CAG\cesaweblog
+CAG\ACE-ToolboxAdmin
+CAG\SAIUSR
+CAG\ZMR0009
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPWKR01\ceadmin
+CAG\Server Administrators
+CAG\sawalker
+CAG\YZZ0035
+CAG\YZZ0034
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVAPPWLD01\ceadmin
+CAG\Server Administrators
+CAG\sacewld
+CAG\ZAG0121
+CAG\YRS0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVBUSSAP01\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVBUSSAP02\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+cag\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVFILPS01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVIAS01\profile
+CEPVIAS01\ceadmin
+CAG\Server Administrators
+CAG\ZJB0013
+CAG\ZJW0006
+CAG\zce0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVIAS02\ceadmin
+CAG\Server Administrators
+CEPVIAS02\profile
+CAG\ZJW0006
+CAG\ACC-Inet services Team
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVMIISFP01\ceadmin
+CAG\Server Administrators
+cag\samiis
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVMOMWEB01\ceadmin
+CAG\Server Administrators
+CAG\ACE-MOMConfgAdms
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVNOTAPP01\ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CEPVNOTAPP01\db2admin
+CAG\YTK0006
+CAG\SARLGprod
+CAG\ZJC0019
+CAG\
+CAG\YPF0006
+CAG\YIB0005
+CAG\ZSH0171
+CAG\YTL0025
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVNOTMTA01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVPNMGT03\ceadmin
+CAG\Server Administrators
+CAG\sasql
+CAG\CESAICECAP
+CAG\ZJW0006
+CAG\ZJB0018
+CAG\ACC-SqlServAdmin
+CAG\ACC-CPR_Database_Admin
+CAG\ZLF0002
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBARG01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ZNR0002
+CAG\ZMR0009
+CEPVWEBARG01\IUSR_CEPVWEBARG01
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBCHP01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBERM01\Ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZLF0063
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBFDS01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ACE-FFGDailySalesAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBFFM01\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\ACC-Web Infrastructure
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBFRM01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+cag\saffgfrm
+CAG\
+CAG\ZGO0013
+cag\ZAC0111
+CAG\XCC0046
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBLDR01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CEPVWEBLDR01\LDRPSService
+CAG\ACC-Web Infrastructure
+CEPVWEBLDR01\IWAM_CEPVWEBLDR01
+CEPVWEBLDR01\IUSR_CEPVWEBLDR01
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBMIR01\ceadmin
+CAG\Server Administrators
+CEPVWEBMIR01\caunint
+CAG\samirprod
+CAG\
+CAG\ATS0147
+CAG\ACC-Web Infrastructure
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBSAP01\ceadmin
+CAG\Server Administrators
+CAG\sanucleus
+CAG\ACC-Web Infrastructure
+CEPVWEBSAP01\itsadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBSAP02\ceadmin
+CAG\Server Administrators
+CAG\sanucleus
+CAG\ACC-Web Infrastructure
+CEPVWEBSAP02\itsadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBTMA01\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\ATS0147
+CAG\SAIUSR
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBTRD01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+cag\cesaweblog
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBTRD02\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+cag\cesaweblog
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWEBTWZ01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZRA0010
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPVWTSSAPOSS01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEB01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CEPWEB01\IUSR_CEPWEB01
+CEPWEB01\caunint
+CEPWEB01\cinprod
+CEPWEB01\cinqas
+CAG\00002A17
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+CAG\ACC-Web Infrastructure
+CAG\SAIUSR
+CAG\SACAScheduler
+CAG\Domain Admins
+CAG\SACAScheduler
+CAG\cesaweblog
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEB02\ceadmin
+S-1-5-21-203837754-2088124403-618671499-512
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-1564684767-1920817541-2094596356-10775
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\ACC-CEAdmins
+CAG\ACC-Web Infrastructure
+CAG\SAIUSR
+CAG\cesaweblog
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEB03\ceadmin
+CAG\Server Administrators
+CAG\cesacepweb03
+CAG\ACC-Web Infrastructure
+CAG\cesawebtester
+CAG\ZMN0001
+CAG\ZBL0070
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEB04\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-203837754-2088124403-618671499-2065
+S-1-5-21-591814303-2102659500-618671499-1770
+CEPWEB04\IUSR_CEPWEB04
+CEPWEB04\IWAM_CEPWEB04
+CEPWEB04\db2admin
+CEPWEB04\mtsuser
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+CAG\ACC-Web Infrastructure
+CAG\SAIUSR
+CAG\cesaweblog
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEB06\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\cesaweblog
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEB07\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\cesaweblog
+CAG\SAIUSR
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBAIS01\ceadmin
+CAG\Server Administrators
+CAG\saceauto
+CAG\ACC-Web Infrastructure
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBAPV01\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+cag\saapprova
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBBMC01\ceadmin
+CAG\Server Administrators
+CAG\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBBMC02\ceadmin
+CAG\Server Administrators
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBCEN01\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CEPWEBCEN01\caunint
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\ACC-CEAdmins
+CAG\ACC-Domain Admins
+CAG\SA_Centra
+CAG\SACAScheduler
+CAG\0000296F
+CAG\ZAT0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBCEN02\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\ACC-CEAdmins
+CAG\ACC-Domain Admins
+CAG\SA_Centra
+CAG\0000296F
+CAG\ZAT0005
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBCIN01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CEPWEBCIN01\webadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBCIN02\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZLF0002
+CEPWEBCIN02\webadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBCRSN01\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CEPWEBCRSN01\caunint
+CAG\saccaqas
+CAG\saccaprod
+CAG\saccadev
+CAG\sacecrs
+CAG\SAIUSR
+CAG\ACC-Web Infrastructure
+CAG\ATS0147
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBCYB01\ceadmin
+CEPWEBCYB01\caunint
+CEPWEBCYB01\db2admin
+CAG\ZSR0023
+CEPWEBCYB01\hcyprod
+CEPWEBCYB01\hcyqas
+CAG\Server Administrators
+CAG\sametro
+CAG\Domain Admins
+CAG\awsadmin
+CAG\awsmanager
+CAG\hcyqas
+CAG\hcyprod
+CAG\ZSS0003
+CAG\sahcyqas
+CAG\sahcyprod
+CAG\ZJB0041
+CAG\ACC-CEAdmins
+CAG\ACC-Web Infrastructure
+CAG\CC CEPSQLCYB01 DB Al
+CAG\SACAScheduler
+CAG\YKR0045
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBFNET02\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZMN0001
+CAG\ZLF0063
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBFNET03\Ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\AMN0001
+CAG\AEL0041
+CAG\ADB0252
+CAG\ABL0070
+CAG\SAP8Admin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBINF01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\SAREALESTATE
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBLBV01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1836
+CAG\Server Administrators
+CAG\saceauto
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBPS02\ceadmin
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\SA_Centra
+CEPWEBPS02\IWAM_CEPWEBPS02
+CAG\ACC-Web Infrastructure
+CAG\
+CAG\
+CAG\
+CAG\ZRA0010
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBSCC01\Ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CEPWEBSCC01\iceAdmin
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBSPS01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+cag\SASharepoint
+CAG\sasql
+cag\saceauto
+CAG\
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBTD02\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-203837754-2088124403-618671499-2024
+CAG\Server Administrators
+CAG\Domain Admins
+CAG\ACC-CEAdmins
+CAG\ACC-DB2ADM
+CAG\ZSA0008
+CAG\ACC-Domain Admins
+CAG\satools
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWEBTDI01\ceadmin
+CAG\Server Administrators
+CAG\TestDirector_Prd
+CAG\ACC-Web Infrastructure
+CAG\SACTAQAS
+CAG\SACTAPROD
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTS01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTS02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSADM02\ceadmin
+CEPWTSADM02\sam
+CAG\Server Administrators
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSCFF01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSCFF02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSCFF03\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSCGF02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSCGF03\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSDRY01\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSDRY02\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSDRY03\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSDRY04\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSDRY05\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\ZSG0009
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSDRY06\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSDRY07\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSGHS01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Server Administrators
+CAG\00003767
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSGL01\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSGL07\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSGL08\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSGL09\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSGL10\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSGL11\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSGL12\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSLBV01\CEADMIN
+CAG\Server Administrators
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSLBV02\CEADMIN
+CAG\Server Administrators
+CAG\saprofmaker
+CAG\SACEMOMACT
+CAG\SASLOGICAdmin
+CAG\ZJL0018
+CAG\ZLF0047
+CAG\ZJH0028
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSLOG01\ceadmin
+CAG\Server Administrators
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\ZSG0009
+S-1-5-21-1564684767-1920817541-2094596356-300414
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSLOG02\CEADMIN
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Server Administrators
+CAG\ZSG0009
+CAG\0004957E
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSLOG03\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\YTK0006
+CAG\ZLF0002
+CEPWTSLOG03\db2admin
+CAG\saceauto
+CAG\SACEMOMACT
+CAG\XRF0061
+CAG\ACC-HelpDesk1.5
+CAG\YIB0005
+CAG\ZSH0171
+CAG\YTL0025
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSNET01\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\ZJB0013
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSODM01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+cag\zae0004
+CAG\ACE-OnDemand
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSPHR03\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSPHR04\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP00\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP03\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP04\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP05\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP06\ceadmin
+cag\saxpima
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP07\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP08\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP09\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP10\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP11\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP13\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP14\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP15\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP16\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP17\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP18\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP19\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP20\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP21\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP22\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP23\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP24\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP25\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSAP26\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSEN01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\Server Administrators
+CAG\000091A3
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSSPR02\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1836
+CAG\Server Administrators
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSTC01\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSTC02\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\saceauto
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSTC03\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\Domain Admins
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSTC04\ceadmin
+CAG\Server Administrators
+CAG\saxpima
+CAG\ACC-HelpDesk1.5
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPWTSZDC01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXADC01\ceadmin
+CEPXADC01\caunint
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+CAG\saprofmaker
+CAG\saextcag
+CAG\SA_ADPC_Reporter
+CAG\Server Administrators
+CAG\ZAC0001
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXADC02\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXBH01\ceadmin
+CAG\samom
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXBH02\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXBH03\ceadmin
+CAG\samom
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\safaxsys
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXBH04\ceadmin
+CAG\samom
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\saextcag
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CAG\ceadmin
+CAG\SASMS
+CAG\SMS&_DC0204ILALT01
+CAG\SMS#_DC0029MNWEL01
+CAG\SMS#_DC0284ILDAN01
+CAG\SMS#_DC1850MAMAR01
+CAG\SMS#_DC0105ALMON01
+CAG\SMS#_DC0465NEOMA07
+CAG\SMS#_DC0457NEOMA03
+CAG\SMS#_DC1058NEOMA01
+CAG\SMS#_DC0089MOKAN01
+CAG\SMS#_DC0130ININD01
+CAG\SMS#_DC0141IACOU01
+CAG\SMS#_DC0019IAMAS01
+CAG\SMS#_DC0022NEOMA01
+CAG\SMS#_DC0023INPER01
+CAG\SMS#_DC0150ARRUS01
+CAG\SMS#_DC0410NCCHA01
+CAG\SMS#_DC0132NJMOO01
+CAG\SMS#_DC0185CAMOD01
+CAG\SMS#_DC0144OHARC01
+CAG\SMS#_DC0465NEOMA06
+CAG\SMS#_DC1838NEOMA01
+CAG\SMS#_DC1076MOSAI01
+CAG\SMS#_DC1006NCGAR01
+CAG\SMS#_DC1012NJTIN01
+CAG\SMS#_DC1752CAMOD01
+CAG\SMS#_DC1075CAFRE01
+CAG\SMS#_DC1694QBBOI01
+CAG\SMS#_DC0554TNNEW01
+CAG\SMS#_DC0552CAHEL01
+CAG\SMS#_DC0577OHPER01
+CAG\SMS#_DC0581GASYL01
+CAG\SMS#_DC0938IANOR01
+CAG\SMS#_DC0220MNHAS01
+CAG\SMS#_DC1061ONNIA01
+CAG\SMS#_DC0546TNMEM01
+CAG\SMS#_DC0548WIMEN01
+CAG\SMS#_DC0234NJCRA01
+CAG\SMS#_DC0558CAOAK01
+CAG\SMS#_DC0226NEOMA01
+CAG\SMS#_DC1736CAPLE01
+CAG\SMS#_DC0134MOSAI01
+CAG\SMS#_DC1847FLTAM01
+CAG\SMS#_DC0308TXFOR01
+CAG\SMS#_DC0024MIQUI01
+CAG\SMS#_DC1018NYJER01
+CAG\SMS#_DC0276WAPAS01
+CAG\SMS#_DC0280FLTAM01
+CAG\SMS#_DC0281IDTWI01
+CAG\SMS#_DC0260WACON01
+CAG\SMS#_DC0267ORBOA01
+CAG\SMS#_DC0123ILSOU01
+CAG\Domain Admins
+CAG\SMSClient_001
+CAG\SMSClient_002
+CAG\SMSClient_003
+CONAGRAFOODS\Enterprise Admins
+CONAGRAFOODS\ceadmin
+CAG\SMS&_CEPXGIL01
+CAG\SMSInternalCliGrp
+CAG\SMS&_DC0499ILDOW01
+CAG\SMS&_DC0205KSATC01
+CAG\SMS&_DC0939TXDAL01
+CAG\SMS&_DC0125ILDOW01
+CAG\CEP0465SMS02$
+CAG\CEP0465SMS03$
+CAG\CEP0984SMS01$
+CAG\CEP0457SMS02$
+CAG\SMS&_DC0442RECOVERY
+CAG\SMS&_CEPCAG01
+CAG\SMS&_DC0273CALAP01
+CAG\SMSSvc_CM1_0000
+CAG\SMSSvc_CM1_0003
+CAG\SMSSvc_CM1_0002
+CAG\SMSSvc_ETR_0002
+CAG\SMS&_DC0002IABRI01
+CAG\SMS&_DC0274KYLOU01
+CAG\SMS&_DC0284ILDAN01
+CAG\SMS&_DC0021OHNEV01
+CAG\SMS&_DC0029MNWEL01
+CAG\SMS&_DC0070WIBRO01
+CAG\SMS&_DC0105ALMON01
+CAG\CEP0442SMS01$
+CAG\SMS#_DC0265WARIC01
+CAG\SMS#_DC0005ILDIX01
+CAG\SMS#_DC0282ORWES01
+CAG\SMS#_DC0272NCHOL01
+CAG\SMS#_DC0038MDQUE01
+CAG\SMSSvc_VPN_0000
+CAG\SMSSvc_DGV_0001
+CAG\SMSSvc_DGV_0000
+CAG\SMSSvc_ETR_0003
+CAG\SMSClient_005
+CAG\SMSClient_006
+CAG\SMSClient_007
+CAG\samom
+CAG\SADHCPBackup
+CAG\CEP0125SMS01$
+CAG\CEP1054SMS01$
+CAG\SASLOGIC
+CAG\CEP0457SMS01$
+CAG\CEP0465SMS01$
+CAG\CEP0465SMS04$
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CAG\ceadmin
+CAG\SASMS
+CAG\SMS&_DC0204ILALT01
+CAG\SMS#_DC0029MNWEL01
+CAG\SMS#_DC0284ILDAN01
+CAG\SMS#_DC1850MAMAR01
+CAG\SMS#_DC0105ALMON01
+CAG\SMS#_DC0465NEOMA07
+CAG\SMS#_DC0457NEOMA03
+CAG\SMS#_DC1058NEOMA01
+CAG\SMS#_DC0089MOKAN01
+CAG\SMS#_DC0130ININD01
+CAG\SMS#_DC0141IACOU01
+CAG\SMS#_DC0019IAMAS01
+CAG\SMS#_DC0022NEOMA01
+CAG\SMS#_DC0023INPER01
+CAG\SMS#_DC0150ARRUS01
+CAG\SMS#_DC0410NCCHA01
+CAG\SMS#_DC0132NJMOO01
+CAG\SMS#_DC0185CAMOD01
+CAG\SMS#_DC0144OHARC01
+CAG\SMS#_DC0465NEOMA06
+CAG\SMS#_DC1838NEOMA01
+CAG\SMS#_DC1076MOSAI01
+CAG\SMS#_DC1006NCGAR01
+CAG\SMS#_DC1012NJTIN01
+CAG\SMS#_DC1752CAMOD01
+CAG\SMS#_DC1075CAFRE01
+CAG\SMS#_DC1694QBBOI01
+CAG\SMS#_DC0554TNNEW01
+CAG\SMS#_DC0552CAHEL01
+CAG\SMS#_DC0577OHPER01
+CAG\SMS#_DC0581GASYL01
+CAG\SMS#_DC0938IANOR01
+CAG\SMS#_DC0220MNHAS01
+CAG\SMS#_DC1061ONNIA01
+CAG\SMS#_DC0546TNMEM01
+CAG\SMS#_DC0548WIMEN01
+CAG\SMS#_DC0234NJCRA01
+CAG\SMS#_DC0558CAOAK01
+CAG\SMS#_DC0226NEOMA01
+CAG\SMS#_DC1736CAPLE01
+CAG\SMS#_DC0134MOSAI01
+CAG\SMS#_DC1847FLTAM01
+CAG\SMS#_DC0308TXFOR01
+CAG\SMS#_DC0024MIQUI01
+CAG\SMS#_DC1018NYJER01
+CAG\SMS#_DC0276WAPAS01
+CAG\SMS#_DC0280FLTAM01
+CAG\SMS#_DC0281IDTWI01
+CAG\SMS#_DC0260WACON01
+CAG\SMS#_DC0267ORBOA01
+CAG\SMS#_DC0123ILSOU01
+CAG\Domain Admins
+CAG\SMSClient_001
+CAG\SMSClient_002
+CAG\SMSClient_003
+CONAGRAFOODS\Enterprise Admins
+CONAGRAFOODS\ceadmin
+CAG\SMS&_CEPXGIL01
+CAG\SMSInternalCliGrp
+CAG\SMS&_DC0499ILDOW01
+CAG\SMS&_DC0205KSATC01
+CAG\SMS&_DC0939TXDAL01
+CAG\SMS&_DC0125ILDOW01
+CAG\CEP0465SMS02$
+CAG\CEP0465SMS03$
+CAG\CEP0984SMS01$
+CAG\CEP0457SMS02$
+CAG\SMS&_DC0442RECOVERY
+CAG\SMS&_CEPCAG01
+CAG\SMS&_DC0273CALAP01
+CAG\SMSSvc_CM1_0000
+CAG\SMSSvc_CM1_0003
+CAG\SMSSvc_CM1_0002
+CAG\SMSSvc_ETR_0002
+CAG\SMS&_DC0002IABRI01
+CAG\SMS&_DC0274KYLOU01
+CAG\SMS&_DC0284ILDAN01
+CAG\SMS&_DC0021OHNEV01
+CAG\SMS&_DC0029MNWEL01
+CAG\SMS&_DC0070WIBRO01
+CAG\SMS&_DC0105ALMON01
+CAG\CEP0442SMS01$
+CAG\SMS#_DC0265WARIC01
+CAG\SMS#_DC0005ILDIX01
+CAG\SMS#_DC0282ORWES01
+CAG\SMS#_DC0272NCHOL01
+CAG\SMS#_DC0038MDQUE01
+CAG\SMSSvc_VPN_0000
+CAG\SMSSvc_DGV_0001
+CAG\SMSSvc_DGV_0000
+CAG\SMSSvc_ETR_0003
+CAG\SMSClient_005
+CAG\SMSClient_006
+CAG\SMSClient_007
+CAG\samom
+CAG\SADHCPBackup
+CAG\CEP0125SMS01$
+CAG\CEP1054SMS01$
+CAG\SASLOGIC
+CAG\CEP0457SMS01$
+CAG\CEP0465SMS01$
+CAG\CEP0465SMS04$
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CAG\ceadmin
+CAG\SASMS
+CAG\SMS&_DC0204ILALT01
+CAG\SMS#_DC0029MNWEL01
+CAG\SMS#_DC0284ILDAN01
+CAG\SMS#_DC1850MAMAR01
+CAG\SMS#_DC0105ALMON01
+CAG\SMS#_DC0465NEOMA07
+CAG\SMS#_DC0457NEOMA03
+CAG\SMS#_DC1058NEOMA01
+CAG\SMS#_DC0089MOKAN01
+CAG\SMS#_DC0130ININD01
+CAG\SMS#_DC0141IACOU01
+CAG\SMS#_DC0019IAMAS01
+CAG\SMS#_DC0022NEOMA01
+CAG\SMS#_DC0023INPER01
+CAG\SMS#_DC0150ARRUS01
+CAG\SMS#_DC0410NCCHA01
+CAG\SMS#_DC0132NJMOO01
+CAG\SMS#_DC0185CAMOD01
+CAG\SMS#_DC0144OHARC01
+CAG\SMS#_DC0465NEOMA06
+CAG\SMS#_DC1838NEOMA01
+CAG\SMS#_DC1076MOSAI01
+CAG\SMS#_DC1006NCGAR01
+CAG\SMS#_DC1012NJTIN01
+CAG\SMS#_DC1752CAMOD01
+CAG\SMS#_DC1075CAFRE01
+CAG\SMS#_DC1694QBBOI01
+CAG\SMS#_DC0554TNNEW01
+CAG\SMS#_DC0552CAHEL01
+CAG\SMS#_DC0577OHPER01
+CAG\SMS#_DC0581GASYL01
+CAG\SMS#_DC0938IANOR01
+CAG\SMS#_DC0220MNHAS01
+CAG\SMS#_DC1061ONNIA01
+CAG\SMS#_DC0546TNMEM01
+CAG\SMS#_DC0548WIMEN01
+CAG\SMS#_DC0234NJCRA01
+CAG\SMS#_DC0558CAOAK01
+CAG\SMS#_DC0226NEOMA01
+CAG\SMS#_DC1736CAPLE01
+CAG\SMS#_DC0134MOSAI01
+CAG\SMS#_DC1847FLTAM01
+CAG\SMS#_DC0308TXFOR01
+CAG\SMS#_DC0024MIQUI01
+CAG\SMS#_DC1018NYJER01
+CAG\SMS#_DC0276WAPAS01
+CAG\SMS#_DC0280FLTAM01
+CAG\SMS#_DC0281IDTWI01
+CAG\SMS#_DC0260WACON01
+CAG\SMS#_DC0267ORBOA01
+CAG\SMS#_DC0123ILSOU01
+CAG\Domain Admins
+CAG\SMSClient_001
+CAG\SMSClient_002
+CAG\SMSClient_003
+CONAGRAFOODS\Enterprise Admins
+CONAGRAFOODS\ceadmin
+CAG\SMS&_CEPXGIL01
+CAG\SMSInternalCliGrp
+CAG\SMS&_DC0499ILDOW01
+CAG\SMS&_DC0205KSATC01
+CAG\SMS&_DC0939TXDAL01
+CAG\SMS&_DC0125ILDOW01
+CAG\CEP0465SMS02$
+CAG\CEP0465SMS03$
+CAG\CEP0984SMS01$
+CAG\CEP0457SMS02$
+CAG\SMS&_DC0442RECOVERY
+CAG\SMS&_CEPCAG01
+CAG\SMS&_DC0273CALAP01
+CAG\SMSSvc_CM1_0000
+CAG\SMSSvc_CM1_0003
+CAG\SMSSvc_CM1_0002
+CAG\SMSSvc_ETR_0002
+CAG\SMS&_DC0002IABRI01
+CAG\SMS&_DC0274KYLOU01
+CAG\SMS&_DC0284ILDAN01
+CAG\SMS&_DC0021OHNEV01
+CAG\SMS&_DC0029MNWEL01
+CAG\SMS&_DC0070WIBRO01
+CAG\SMS&_DC0105ALMON01
+CAG\CEP0442SMS01$
+CAG\SMS#_DC0265WARIC01
+CAG\SMS#_DC0005ILDIX01
+CAG\SMS#_DC0282ORWES01
+CAG\SMS#_DC0272NCHOL01
+CAG\SMS#_DC0038MDQUE01
+CAG\SMSSvc_VPN_0000
+CAG\SMSSvc_DGV_0001
+CAG\SMSSvc_DGV_0000
+CAG\SMSSvc_ETR_0003
+CAG\SMSClient_005
+CAG\SMSClient_006
+CAG\SMSClient_007
+CAG\samom
+CAG\SADHCPBackup
+CAG\CEP0125SMS01$
+CAG\CEP1054SMS01$
+CAG\CEP0457SMS01$
+CAG\SASLOGIC
+CAG\CEP0465SMS01$
+CAG\CEP0465SMS04$
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CAG\ceadmin
+CAG\SASMS
+CAG\SMS&_DC0204ILALT01
+CAG\SMS#_DC0029MNWEL01
+CAG\SMS#_DC0284ILDAN01
+CAG\SMS#_DC1850MAMAR01
+CAG\SMS#_DC0105ALMON01
+CAG\SMS#_DC0465NEOMA07
+CAG\SMS#_DC0457NEOMA03
+CAG\SMS#_DC1058NEOMA01
+CAG\SMS#_DC0089MOKAN01
+CAG\SMS#_DC0130ININD01
+CAG\SMS#_DC0141IACOU01
+CAG\SMS#_DC0019IAMAS01
+CAG\SMS#_DC0022NEOMA01
+CAG\SMS#_DC0023INPER01
+CAG\SMS#_DC0150ARRUS01
+CAG\SMS#_DC0410NCCHA01
+CAG\SMS#_DC0132NJMOO01
+CAG\SMS#_DC0185CAMOD01
+CAG\SMS#_DC0144OHARC01
+CAG\SMS#_DC0465NEOMA06
+CAG\SMS#_DC1838NEOMA01
+CAG\SMS#_DC1076MOSAI01
+CAG\SMS#_DC1006NCGAR01
+CAG\SMS#_DC1012NJTIN01
+CAG\SMS#_DC1752CAMOD01
+CAG\SMS#_DC1075CAFRE01
+CAG\SMS#_DC1694QBBOI01
+CAG\SMS#_DC0554TNNEW01
+CAG\SMS#_DC0552CAHEL01
+CAG\SMS#_DC0577OHPER01
+CAG\SMS#_DC0581GASYL01
+CAG\SMS#_DC0938IANOR01
+CAG\SMS#_DC0220MNHAS01
+CAG\SMS#_DC1061ONNIA01
+CAG\SMS#_DC0546TNMEM01
+CAG\SMS#_DC0548WIMEN01
+CAG\SMS#_DC0234NJCRA01
+CAG\SMS#_DC0558CAOAK01
+CAG\SMS#_DC0226NEOMA01
+CAG\SMS#_DC1736CAPLE01
+CAG\SMS#_DC0134MOSAI01
+CAG\SMS#_DC1847FLTAM01
+CAG\SMS#_DC0308TXFOR01
+CAG\SMS#_DC0024MIQUI01
+CAG\SMS#_DC1018NYJER01
+CAG\SMS#_DC0276WAPAS01
+CAG\SMS#_DC0280FLTAM01
+CAG\SMS#_DC0281IDTWI01
+CAG\SMS#_DC0260WACON01
+CAG\SMS#_DC0267ORBOA01
+CAG\SMS#_DC0123ILSOU01
+CAG\Domain Admins
+CAG\SMSClient_001
+CAG\SMSClient_002
+CAG\SMSClient_003
+CAG\SMSClient_005
+CAG\SMSClient_006
+CAG\SMSClient_007
+CAG\samom
+CONAGRAFOODS\Enterprise Admins
+CONAGRAFOODS\ceadmin
+CAG\SMS&_CEPXGIL01
+CAG\SMSInternalCliGrp
+CAG\SMS&_DC0499ILDOW01
+CAG\SMS&_DC0205KSATC01
+CAG\SMS&_DC0939TXDAL01
+CAG\SMS&_DC0125ILDOW01
+CAG\CEP0465SMS02$
+CAG\CEP0465SMS03$
+CAG\CEP0984SMS01$
+CAG\CEP0457SMS02$
+CAG\SMS&_DC0442RECOVERY
+CAG\SMS&_CEPCAG01
+CAG\SMS&_DC0273CALAP01
+CAG\SMSSvc_CM1_0000
+CAG\SMSSvc_CM1_0003
+CAG\SMSSvc_CM1_0002
+CAG\SMSSvc_ETR_0002
+CAG\SMS&_DC0002IABRI01
+CAG\SMS&_DC0274KYLOU01
+CAG\SMS&_DC0284ILDAN01
+CAG\SMS&_DC0021OHNEV01
+CAG\SMS&_DC0029MNWEL01
+CAG\SMS&_DC0070WIBRO01
+CAG\SMS&_DC0105ALMON01
+CAG\CEP0442SMS01$
+CAG\SMS#_DC0265WARIC01
+CAG\SMS#_DC0005ILDIX01
+CAG\SMS#_DC0282ORWES01
+CAG\SMS#_DC0272NCHOL01
+CAG\SMS#_DC0038MDQUE01
+CAG\SMSSvc_VPN_0000
+CAG\SMSSvc_DGV_0001
+CAG\SMSSvc_DGV_0000
+CAG\SMSSvc_ETR_0003
+CAG\SADHCPBackup
+CAG\CEP0125SMS01$
+CAG\CEP1054SMS01$
+CAG\SASLOGIC
+CAG\CEP0457SMS01$
+CAG\CEP0465SMS01$
+CAG\CEP0465SMS04$
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB00\ceadmin
+CAG\E2KID Global IDs
+CAG\samom
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\saextcag
+CAG\ajt0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB01\ceadmin
+CAG\E2KID Global IDs
+CAG\samom
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB02\ceadmin
+CAG\E2KID Global IDs
+CAG\SASMS
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB03\ceadmin
+CAG\E2KID Global IDs
+CAG\samom
+CAG\SASMS
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\cesaxtender
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB04\ceadmin
+CAG\E2KID Global IDs
+CAG\samom
+CAG\SASMS
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\E2KID05
+CAG\cesaxtender
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB05\ceadmin
+CAG\E2KID Global IDs
+CAG\samom
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\cesaxtender
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB06\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+CAG\saextcag
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB07\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB08\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB09\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB10\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+CAG\E2KID10
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB11\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB12\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB13\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB14\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXMB15\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXOWA01\ceadmin
+CAG\Server Administrators
+CAG\E2KID Global IDs
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXOWA02\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXPF01\ceadmin
+CAG\samom
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\SASMS
+CAG\saextcag
+CAG\cesaxtender
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEPXPF02\ceadmin
+CAG\E2KID Global IDs
+CAG\SMSClient_003
+CAG\SMSClient_002
+CAG\SMSClient_001
+CAG\samom
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPARG01\ceadmin
+CAG\Server Administrators
+CEQAPPARG01\webadmin
+CAG\saceauto
+CEQAPPARG01\DWEXE
+CEQAPPARG01\caunint
+CAG\sacasqas
+CAG\ACC-Web Infrastructure
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPBMC01\Ceadmin
+CAG\Server Administrators
+cag\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPBMC02\Ceadmin
+CAG\Server Administrators
+CAG\sabmcadm
+CAG\AJK0154
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPLAB01\ceadmin
+CAG\Server Administrators
+CAG\sacondirect
+CAG\salabor
+CAG\CESACAUNINT
+CAG\CFLIT
+CAG\ACC-Web Infrastructure
+CAG\YRL0024
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPLIMS01\ceadmin
+CAG\Server Administrators
+CEQAPPLIMS01\caunint
+CAG\SAPDLqas
+CAG\XCC0044
+CAG\ZML0164
+CAG\ZEC0058
+CAG\YKG0034
+CAG\ZMW0197
+CAG\salimsdev
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPLIMS02\ceadmin
+CAG\Server Administrators
+cag\salimsdev
+CAG\ZPS0088
+cag\ZMW0197
+CEQAPPLIMS02\zmw0197
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPLIMS03\ceadmin
+CAG\Server Administrators
+cag\salimsdev
+CAG\ZPS0088
+CAG\ZMW0197
+CEQAPPLIMS03\zmw0197
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPLIMS04\ceadmin
+CAG\Server Administrators
+cag\salimsdev
+CAG\ZPS0088
+CAG\ZMW0197
+CEQAPPLIMS04\zmw0197
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQAPPLIMS05\ceadmin
+CAG\Server Administrators
+cag\salimsdev
+CAG\ZPS0088
+cag\ZMW0197
+CEQAPPLIMS05\zmw0197
+
+NAME    Administrators
+COMMENT a
+NUMBER  544
+MEMBERS:
+CEQAPPPORT01\ceadmin
+CAG\Server Administrators
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\PTPORTALDEV
+CAG\DEVPORTAL
+CAG\sacondirect
+CAG\ACC-Web Infrastructure
+CAG\sapttracker
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQHOST01\ceadmin
+CAG\Server Administrators
+CAG\SAVCENTER
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQHOST02\ceadmin
+CAG\Server Administrators
+cag\savcenter
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQHOST03\ceadmin
+CAG\Server Administrators
+cag\savcenter
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQHYPPR01\ceadmin
+CAG\Server Administrators
+CAG\cesahypadmin
+CAG\ZSY0023
+CAG\ZSH0001
+CAG\ZJP0197
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQHYPPR02\ceadmin
+CAG\Server Administrators
+CAG\ZSY0023
+CAG\ZSH0001
+CAG\cesahypadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQHYPPR03\ceadmin
+CAG\Server Administrators
+CAG\ZSH0001
+CAG\cesahypadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQRFLOG01\ceadmin
+CAG\Server Administrators
+CEQRFLOG01\caunint
+CEQRFLOG01\db2admin
+CAG\SARLGqas
+CAG\sasql
+CAG\YPF0006
+CAG\YTK0006
+CAG\yib0005
+CAG\
+CAG\ZLF0002
+CAG\ZLF0063
+CAG\ZSH0171
+CAG\YTL0025
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQSQL01\Ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\sasql
+CAG\SAApprova
+CAG\ZDC0002
+CAG\
+CAG\ZHG0024
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQSQLLAB01\ceadmin
+CAG\Server Administrators
+CAG\Cag_Enterprise_Admins
+CAG\sasql
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPCRY01\ceadmin
+CAG\Server Administrators
+CAG\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPCRY02\Administrator
+CAG\Server Administrators
+CAG\sacrystal
+CAG\ACC-SqlServAdmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPFNET01\Ceadmin
+CAG\Server Administrators
+CAG\ZEL0041
+CAG\ZBL0070
+CAG\ZLF0063
+CAG\SAP8Admin
+CAG\AMN0001
+CAG\AEL0041
+CAG\ABL0070
+CAG\
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPFNET02\Ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\ZMN0001
+CAG\ZEL0041
+CAG\ZBL0070
+CEQVAPPFNET02\fnsw
+CAG\sap8admin
+CAG\AMN0001
+CAG\AEL0041
+CAG\ABL0070
+CAG\
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPFNET03\Ceadmin
+CAG\Server Administrators
+CAG\ZLF0063
+CAG\ACC-SqlServAdmin
+cag\sasql
+CAG\SAP8Admin
+CAG\ZLF0002
+CAG\AMN0001
+CAG\AEL0041
+CAG\ABL0070
+CAG\
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPIMG01\ceadmin
+CAG\Server Administrators
+CAG\ZMN0001
+CAG\ACC-SqlServAdmin
+CAG\ZDB0252
+CAG\ADB0252
+CAG\ZNK0029
+CAG\ZEL0041
+CAG\ZBL0070
+CAG\ZDE0072
+CAG\ZCB0222
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPRSK01\ceadmin
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\ZLF0063
+CAG\ZHG0024
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPSAP01\Ceadmin
+CAG\Server Administrators
+CAG\sanucleus
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPSDS01\ceadmin
+CAG\Server Administrators
+CEQVAPPSDS01\caunint
+CAG\sasdsqas
+CAG\sasdsprod
+CAG\SASDSdev
+CAG\XCC0020
+CAG\ATS0147
+CAG\ZSS0003
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVAPPSTLNT01\ceadmin
+CAG\Server Administrators
+CAG\sastlntqa
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVNOTAPP01\ceadmin
+CAG\Server Administrators
+CEQVNOTAPP01\db2admin
+CAG\SARLGqas
+CAG\YTK0006
+CAG\
+CAG\Domain Admins
+CAG\ACC-SqlServAdmin
+CAG\YIB0005
+CAG\ZSH0171
+CAG\YTL0025
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVWEBAPV01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\ZMR0009
+cag\saapprova
+CAG\sasql
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVWEBCHP01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVWEBFRM01\ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\
+cag\saffgfrm
+CAG\ZGO0013
+CAG\ZAC0111
+CAG\XCC0046
+CAG\ZJH0018
+CAG\ZCD0086
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVWEBSAP01\ceadmin
+CAG\Server Administrators
+CAG\sanucleus
+CAG\ACC-Web Infrastructure
+CEQVWEBSAP01\itsadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQVWTSLOG01\ceadmin
+CAG\Server Administrators
+CEQVWTSLOG01\db2admin
+CAG\saxpima
+CAG\SARLGqas
+CAG\YTK0006
+CAG\YPF0006
+CAG\YIB0005
+CAG\
+CAG\
+CAG\ZLF0002
+CAG\ZSH0171
+CAG\YTL0025
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEB01\ceadmin
+CAG\Server Administrators
+CAG\Cag_Enterprise_Admins
+CAG\cesaceqweb01
+CAG\ACC-Web Infrastructure
+CAG\ZMN0001
+CAG\ZBL0070
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEB06\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEBBMC01\ceadmin
+CAG\Server Administrators
+CAG\sabmcadm
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEBBMC02\ceadmin
+CAG\Server Administrators
+CAG\SABMCADM
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEBCIN01\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZCL0008
+CAG\ZJP0170
+CEQWEBCIN01\webadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEBCIN02\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZCL0008
+CEQWEBCIN02\webadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEBCRSN01\Ceadmin
+CAG\Server Administrators
+CAG\ATS0147
+CAG\sacecrs
+CAG\saccaqas
+CAG\saccaprod
+CAG\saccadev
+CEQWEBCRSN01\caunint
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEBFNET02\ceadmin
+CAG\Server Administrators
+CAG\SAIUSR
+CAG\ZBL0070
+CAG\ZMN0001
+CEQWEBFNET02\ASPNET
+CAG\ZLF0063
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWEBFNET03\ceadmin
+CEQWEBFNET03\IUSR_CEQWEBFNET01
+CEQWEBFNET03\IWAM_CEQWEBFNET01
+CEQWEBFNET03\ASPNET
+CAG\Server Administrators
+CAG\ZMR0009
+CAG\ABL0070
+CAG\AMN0001
+CAG\AEL0041
+CAG\ZBL0070
+CAG\SAP8Admin
+CAG\
+CAG\ADB0252
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWTSSAP01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWTSSAP02\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWTSSAP03\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWTSSAP04\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEQWTSSAP05\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CESAPPPOC01\ceadmin
+CAGDEV\Server Administrators
+CAG\Server Administrators
+CAGDEV\ACC-DEVSMS_ADMIN
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETAPPLIMS01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETAPPLIMS02\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETAPPLIMS03\Ceadmin
+CAG\Server Administrators
+CAG\ZPS0088
+CAG\ZMW0197
+CAG\salimsdev
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETAPPUEP01\ceadmin
+CAG\Server Administrators
+CETAPPUEP01\PatchManagementUser
+CETAPPUEP01\IUSR_CETAPPUEP01
+CETAPPUEP01\IWAM_W2K3S-IBM366
+CETAPPUEP01\IWAM_CETAPPUEP01
+CETAPPUEP01\IUSR_W2K3S-IBM366
+CAG\ZAC0001
+CAG\ABP0086
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETDB201\Ceadmin
+CAG\Server Administrators
+CAG\ZLF0002
+CETDB201\db2admin
+CAG\ZKH0009
+CAG\ZSK0098
+CAG\ZLF0063
+CAG\samiis
+CAG\sasql
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Members can fully administer the machine
+NUMBER  544
+MEMBERS:
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETSMSTEST01\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETSMSTEST02\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETSMSTEST03\ceadmin
+CAG\Server Administrators
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETSMSTEST04\ceadmin
+CAG\Server Administrators
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVAPPBMC01\Ceadmin
+CAG\Server Administrators
+CAG\adr0010
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVAPPLR01\ceadmin
+CAG\Server Administrators
+CETVAPPLR01\MI_Viewer
+CAG\ZCL0008
+CAG\saceauto
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVAPPLR02\ceadmin
+CAG\Server Administrators
+CAG\ZCL0008
+CETVAPPLR02\MI_Viewer
+CAG\saceauto
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVBUSSAP01\Ceadmin
+CAG\Server Administrators
+CAG\ZDC0002
+CAG\ZPB0013
+CAG\ZLF0063
+CAG\ATS0147
+CAG\sacrystal
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVBUSSAP02\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\sacrystal
+CAG\ZMR0009
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVBUSSAP03\ceadmin
+CAG\Server Administrators
+CAG\ACC-SqlServAdmin
+CAG\sacrystal
+CAG\ZMR0009
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVIEW01\ceadmin
+CAG\Server Administrators
+CAG\ACC-LANAdmins
+CAG\ZLF0002
+CETVIEW01\PatchManagementUser
+CETVIEW01\IUSR_CETVIEW01
+CETVIEW01\IWAM_CETVIEW01
+CAG\ZJM0014
+NT AUTHORITY\ANONYMOUS LOGON
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVWTSCFF01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETVWTSSAP01\ceadmin
+CAG\Server Administrators
+cag\saxpima
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETWEB01\ceadmin
+S-1-5-21-591814303-2102659500-618671499-1770
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\ACC-Web Infrastructure
+CAG\ACC-CEAdmins
+CETWEB01\filenet
+S-1-5-21-203837754-2088124403-618671499-2376
+S-1-5-21-643127982-910442530-1544898942-8271
+CAG\ZDL0128
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+CAG\ACC-Web Infrastructure
+CAG\00001B48
+CAG\00005049
+CAG\Domain Admins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETWEB06\ceadmin
+CAG\Server Administrators
+CAG\ACC-Web Infrastructure
+CAG\ZRA0010
+CAG\
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CETWTSDRY01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CETWTSORA01\ceadmin
+S-1-5-21-203837754-2088124403-618671499-1797
+S-1-5-21-591814303-2102659500-618671499-1770
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+CETWTSORA01\test
+CAG\SATEST
+CAGQA\ZDM0018
+CAG\SACEMOMACT
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CETWTSSAP01\ceadmin
+CAG\saxpima
+CAG\ACC-CEAdmins
+CAG\Server Administrators
+CAG\ZJL0018
+
+NAME    Administrators
+COMMENT Members can fully administer the computer/domain
+NUMBER  544
+MEMBERS:
+CETWTSWMS01\ceadmin
+CAG\Server Administrators
+CAG\ACC-CEAdmins
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEZADS01\Ceadmin
+CAG\Server Administrators
+CAG\CEZADS01$
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEZAPPCES01\Ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEZAPPCES01\eccadmin
+
+NAME    Administrators
+COMMENT Administrators have complete and unrestricted access to the computer/domain
+NUMBER  544
+MEMBERS:
+CEZAPPCES02\Ceadmin
+CAG\Server Administrators
+CAG\ACC-Storage Admins
+CEZAPPCES02\eccadmin
+

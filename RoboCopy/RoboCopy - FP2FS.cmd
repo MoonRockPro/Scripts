@@ -1,0 +1,1 @@
+robocopy "D:\" "Z:\FSData" /XF thumbs.db desktop.ini *.tmp *.bmp *.png *.jpg *.mov *.avi *.wav *.mp4 *.mp3 *.divx *.vob /COPY:DATSO /MIR /LOG:".\robocopyFS.log" /R:10 /W:30

@@ -1,0 +1,1 @@
+robocopy D:\HomeDir\ z:\homedir\ *.bmp *.png *.jpg /MIR /S /V /LOG:".\robocopy.log" /MON:1 /R:10 /W:30 

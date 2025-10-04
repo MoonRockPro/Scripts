@@ -1,0 +1,1487 @@
+DC0004MOCAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0007NEHAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0010ARHUN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0012ARJON01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0013KSJUN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0014KSKAN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0017COLON01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0018TXLUF01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0019IAMAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0022NEOMA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0023INPER01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0024MIQUI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0025OHSID01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0026ILSAI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0027MNSAI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0073KSOVE01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0075TXPLA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0087MATUR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0112JATOK01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0130ININD01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0131WIMAY01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0132NJMOO01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0134MOSAI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0139ARBAT01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0141IACOU01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0142MOMAC01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0143MOMAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0144OHARC01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0150ARRUS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0151OHTRO01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0154OHMAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0181ILCAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0182CAGIL01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0184PAMAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0185CAMOD01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x0
+        WAIT_HINT          : 0x0
+DC0199PRGUA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0200NMLAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0212COCOM01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0214ALDEC01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0219CAHAN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0220MNHAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0222CAKIN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0226NEOMA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0234NJCRA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0260WACON01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0261ORHER01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0262MNPAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0264WAQUI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0265WARIC01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0266IDAME01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0267ORBOA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0272NCHOL01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0276WAPAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0281IDTWI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0282ORWES01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0290MNLAK01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0291MNMAP01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0292ONMAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0297ILROS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0302MOTRE01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0308TXFOR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0309IAHAM01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0316GASAV01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0341WISUP01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0410NCCHA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0442WAKEN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x0
+        WAIT_HINT          : 0x0
+DC0444MNEDI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0446OHMAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0448PAMIL01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0457NEOMA03
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC1928NEOMA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC1927ILNAP01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC1058NEOMA03
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x0
+        WAIT_HINT          : 0x0
+DC0465NEOMA08
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x7530
+DC0465NEOMA05
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 3  STOP_PENDING 
+                                (STOPPABLE,PAUSABLE,ACCEPTS_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x0
+        WAIT_HINT          : 0x0
+"DNS Server Service Stopped" 
+DC0004MOCAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0007NEHAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0010ARHUN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0012ARJON01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0013KSJUN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0014KSKAN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0017COLON01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0018TXLUF01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0019IAMAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0022NEOMA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0023INPER01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0024MIQUI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0025OHSID01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0026ILSAI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0027MNSAI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0073KSOVE01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0075TXPLA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0087MATUR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0112JATOK01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0130ININD01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0131WIMAY01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0132NJMOO01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0134MOSAI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0139ARBAT01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0141IACOU01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0142MOMAC01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0143MOMAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0144OHARC01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0150ARRUS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0151OHTRO01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0154OHMAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0181ILCAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0182CAGIL01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0184PAMAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0185CAMOD01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0199PRGUA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0200NMLAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0212COCOM01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0214ALDEC01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0219CAHAN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0220MNHAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0222CAKIN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0226NEOMA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0234NJCRA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0260WACON01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0261ORHER01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0262MNPAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0264WAQUI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0265WARIC01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0266IDAME01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0267ORBOA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0272NCHOL01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0276WAPAS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0281IDTWI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0282ORWES01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0290MNLAK01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0291MNMAP01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0292ONMAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0297ILROS01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0302MOTRE01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0308TXFOR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0309IAHAM01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0316GASAV01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0341WISUP01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0410NCCHA01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0442WAKEN01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0444MNEDI01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0446OHMAR01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0448PAMIL01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC0457NEOMA03
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC1928NEOMA01
+[SC] StartService FAILED 1056:
+
+An instance of the service is already running.
+
+DC1927ILNAP01
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+DC1058NEOMA03
+[SC] StartService FAILED 1056:
+
+An instance of the service is already running.
+
+DC0465NEOMA08
+[SC] StartService FAILED 1056:
+
+An instance of the service is already running.
+
+DC0465NEOMA05
+
+SERVICE_NAME: DNS
+        TYPE               : 10  WIN32_OWN_PROCESS 
+        STATE              : 2  START_PENDING 
+                                (NOT_STOPPABLE,NOT_PAUSABLE,IGNORES_SHUTDOWN)
+        WIN32_EXIT_CODE    : 0	(0x0)
+        SERVICE_EXIT_CODE  : 0	(0x0)
+        CHECKPOINT         : 0x1
+        WAIT_HINT          : 0x4e20
+"DNS Server Service Started" 

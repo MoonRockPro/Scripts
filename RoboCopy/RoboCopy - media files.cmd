@@ -1,0 +1,1 @@
+robocopy D:\HomeDir\ z:\homedir\ *.mov *.avi *.wav *.mp4 *.mp3 *.divx *.vob /MIR /S /V /LOG:".\robocopymediafiles.log" /MON:1 /R:10 /W:30 

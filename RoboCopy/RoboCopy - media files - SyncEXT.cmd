@@ -1,0 +1,1 @@
+robocopy C:\Shared\HomeDir_mediafiles E:\HomeDir_mediafiles  /MIR /S /V /LOG:"E:\HomeDir_media files\robocopy.log" /MON:1 /R:10 /W:30 

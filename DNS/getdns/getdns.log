@@ -1,0 +1,3480 @@
+CEPCAG01
+ [3] HP Network Fault Tolerant Team
+ 172.24.57.10
+ 172.24.57.12
+
+
+CEPCAG02
+ [4] HP Network Fault Tolerant Team
+ 172.24.57.11
+ 172.24.57.13
+
+
+CEPXGC01
+ HP Network Team #1
+ 172.24.62.58
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXGC02
+ [4] HP Network Fault Tolerant Team
+ 172.24.62.59
+ 172.24.57.11
+
+
+CEPXGC03
+ HP Network Team #1
+ 172.24.62.60
+ 172.24.57.16
+
+
+CEPXGC04
+ HP Network Team #1
+ 172.24.62.61
+ 172.24.57.16
+
+
+CEPXGC05
+ BASP Virtual Adapter
+ 172.24.62.62
+ 172.24.57.16
+
+
+CEPXGC06
+ BASP Virtual Adapter
+ 172.24.62.63
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCPSWTS301
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCPSWTS302
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCPSWTS303
+ Compaq NetFlex-3 Driver, Version 4.27
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCTCWTS100
+ AMD PCNET PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCTCWTS101
+ AMD PCNET PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCWTFIL001
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCWTSPHR001
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCWTSUAP001
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCWTSUAP101
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCWTSUAP201
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CCWTSUAP202
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEBLDHOST01
+ HP NC7770 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.9
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEBLDHOST02
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEBLDHOST03
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPARG01
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPBNK01
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPCRS01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPLAB01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPLIMS01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPODS01
+ Network Teaming Intermediate Driver (NTID)
+ 172.29.6.90
+ 172.24.57.16
+
+
+CEDAPPODS02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPPORT01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPRES01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.9.50
+
+
+CEDAPPSCT01
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPTMX01
+ Compaq Network Teaming Driver
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEDAPPWCE01
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDAPPXP301
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST01
+ HP NC7770 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #3
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST02
+ HP NC7770 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7770 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST03
+ HP NC7770 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST04
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7770 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST05
+ HP NC7770 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST06
+ HP NC7770 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST07
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST08
+ HP NC7770 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST09
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHOST10
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDHYPANL01
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ 172.24.57.16
+ 172.29.6.90
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+
+
+CEDSAPEPS01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDSQL01
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEDSQL02
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEDSQL03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEDSQL04
+ BASP Virtual Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDSQL05
+ BASP Virtual Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDSQL06
+ BASP Virtual Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDSQLCYB01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEDSQLLAB01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDSYSTST01
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEDVADAM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEDVAPPARM01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPBIZ01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPBIZ02
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPCAR01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPCRSN01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPCRY01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPEIR01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPFNET01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPFNET02
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPIDM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPKRC01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPMQL01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPOGSM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPPTS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPRSK01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPSAA01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPSAP01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPSDS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPSTLNT01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPTMX01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPTWZ01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPWKR01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVAPPWLD01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVFILPS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVHYPPR01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVMIIS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEDVNOTAPP01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEDVRFLOG01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVSQL02
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVSQL03
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVSYS02
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVSYS03
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVSYS06
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVSYS09
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVSYS10
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBCIN01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBCYB01
+ AMD PCNET Family Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBERM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBFDS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBFFG01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBFFM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBFNET01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBFNET02
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBFNET03
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBFRM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBMIR01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBSAP01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBTWZ01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWTSCFF01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWTSCON01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWEB01
+ Network Teaming Intermediate Driver (NTID) (Microsoft's Packet Scheduler) 
+ Network Teaming Intermediate Driver (NTID) (Microsoft's Packet Scheduler) 
+ 172.24.57.16
+ 172.26.9.90
+
+
+CEDWEB04
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEDWEB06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWEB09
+ Compaq NetFlex-3 Driver, Version 4.26
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWEBCYB01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEDWEBPS01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEDWEBSAP02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEDWEBSAP03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEDWTSGL01
+ Compaq Teaming Miniport Driver
+ 172.24.57.11
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSLOG01
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+ 172.24.57.10
+
+
+CEDWTSOFA01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSORA03
+ Compaq Network Teaming Driver
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSORA04
+ Compaq Network Teaming Driver
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSPHR01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSPHR02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSSAP01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSSAP02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.10
+ 172.24.57.12
+
+
+CEDWTSSAP03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSSAP04
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSSAP05
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDWTSSAP06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CELABHOST01
+ HP NC7170 Dual Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7170 Dual Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPADS01
+ HP Network Teaming Virtual Miniport Driver
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAGNDNS01
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.24.233.34
+ 172.24.233.39
+
+
+CEPAGNDNS02
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.11
+ 172.24.233.34
+ 172.24.233.39
+
+
+CEPAPPARG01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPARM01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPBLKICE01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPBNK01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPCRS01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPCRY01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPCRY02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPCRY05
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPCRY06
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPHR01
+ Compaq Teaming Miniport Driver
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPLAB01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.29.6.90
+ 172.24.57.16
+
+
+CEPAPPLIMS01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPNAS01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPODS01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.29.6.90
+ 172.24.57.16
+
+
+CEPAPPODS02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPPORT01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPRSK01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPSCC01
+ HP NC7782 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7782 Gigabit Server Adapter #2
+
+
+CEPAPPSCT01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPSGU01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPSGU02
+ Compaq Network Teaming Driver
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPSIM01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPSPS01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPTMX01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPAPPTMX02
+ Compaq Network Teaming Driver
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPAPPTRND01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPVCENTR01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPVIS01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPAPPXP301
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPBES01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPCPMGMT
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.21.58
+ 172.24.17.12
+ 172.24.57.16
+
+
+CEPDB201
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPDB202
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPDRVS01
+ VMware Virtual Ethernet Adapter
+ VMware Virtual Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+ VMware Virtual Ethernet Adapter
+ VMware Virtual Ethernet Adapter
+ HP NC3163 Fast Ethernet NIC
+ 172.24.57.16
+ 172.29.6.90
+ VMware Virtual Ethernet Adapter
+ VMware Virtual Ethernet Adapter
+
+
+CEPEMC01
+ HP NC3123 Fast Ethernet NIC
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPEMC02
+ HP Network Team #1
+ 172.24.57.10
+ 172.24.57.12
+
+
+CEPEMC03
+ HP NC3123 Fast Ethernet NIC
+ HP Network Team #1
+ 172.24.57.10
+ 172.24.57.12
+
+
+CEPEMC04
+ HP Network Team #1
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPEMC05
+ HP NC3123 Fast Ethernet NIC
+ HP Network Team #1
+ 172.24.57.10
+ 172.24.57.12
+
+
+CEPEMC06
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPEMC07
+ HP Network Team #2
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPEXTENDER01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPEXTENDER02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPEXTENDER03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPFACIL01
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPFAX
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPFAX01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.59.12
+ 172.24.59.14
+ 172.24.17.11
+ 172.20.1.58
+
+
+CEPFAX02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.59.12
+ 172.24.59.14
+
+
+CEPFILCLS01
+ HP NC7782 Gigabit Server Adapter
+ 172.24.57.16
+ 172.24.6.90
+ HP NC3123 Fast Ethernet NIC
+
+
+CEPFILCLS02
+ HP NC7782 Gigabit Server Adapter
+ 172.24.57.16
+ 172.24.6.90
+ HP NC3123 Fast Ethernet NIC
+
+
+CEPFILENT01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPFTP01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPFTP02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHOST01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7770 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7770 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHOST02
+ HP NC7770 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHOST03
+ HP NC7770 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHOST04
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHOST05
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHOST06
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHOST07
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7771 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHYPANL01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHYPPR01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHYPPR02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPHYPPR03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPINETRPT01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.29.6.90
+ 172.24.57.16
+
+
+CEPIVRSEN01
+ HP NetServer 10/100TX PCI LAN Adapter [Bus 0 Device 2]
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPMOMMS01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMMS02
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMMS03
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMMS04
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMMS05
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMMS06
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMRPT01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMSQL01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMSQL02
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMOMSQL03
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPMQLNPROD
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPMQLNTEST
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPNETIQ01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPNMB01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPNOTAPP06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPPRTSAP01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPREPSCC01
+ HP NC7782 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7782 Gigabit Server Adapter
+
+
+CEPRFLOG01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPROOT01
+ [3] HP Network Fault Tolerant Team
+ 172.24.57.12
+ 172.24.57.13
+
+
+CEPROOT02
+ [3] HP Network Fault Tolerant Team
+ 172.24.57.12
+
+
+CEPROOT03
+ AMD PCNET Family PCI Ethernet Adapter
+ 172.17.108.12
+ 172.24.57.11
+
+
+CEPSQL01
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPSQL02
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPSQL03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPSQL06
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.29.6.90
+ 172.24.57.16
+
+
+CEPSQL08
+ BASP Virtual Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPSQLCYB01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPSQLFNET01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPSQLIMA01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPSQLLAB01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.29.6.90
+ 172.24.57.16
+
+
+CEPSTLNT01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPSYS04
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.10
+ 172.24.57.11
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+
+
+CEPSYS06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPSYS07
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPSYS08
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPSYS09
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPSYS10
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPSYS11
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPTAC01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPTMCM01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPTSMEDN01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPCERT01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPEIR01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPIMG01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPMQA01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPMQL01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPOGSM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPPTS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPRSK01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPSDS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPSTLNT01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPSTLNT02
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPSTLNT03
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPSUS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPTWZ01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPWKR01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVAPPWLD01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVFILPS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVMOMWEB01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVNOTAPP01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPVNOTMTA01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPVPNMGT03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVWEBCHP01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVWEBERM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPVWEBFDS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWEB01
+ Compaq Network Fault Tolerant(NFT) Team in Fail-on-Fault Mode.
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPWEB02
+ Compaq Network Fault Tolerant(NFT) Team in Fail-on-Fault Mode.
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPWEB03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWEB04
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPWEBAIS01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWEBCEN01
+ Compaq Teaming Miniport Driver
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPWEBCEN02
+ Compaq Teaming Miniport Driver
+ 172.24.57.10
+ 172.24.57.11
+
+
+CEPWEBCIN01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWEBCIN02
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWEBGATE01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWEBGATE02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.60
+
+
+CEPWEBLBV01
+ Compaq Network Teaming Driver
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPWEBPS02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPWEBRPT02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.11
+ 172.24.57.10
+
+
+CEPWEBSCC01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWEBSPS01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWEBTD02
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ 172.24.57.10
+ 172.24.57.11
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ 172.24.17.11
+ 172.20.1.58
+
+
+CEPWTSADM02
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSDRY01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSDRY02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSDRY03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSDRY04
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSDRY05
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSDRY06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSDRY07
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPWTSGHS01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSGL01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSGL02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSGL03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSGL04
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSGL05
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSGL06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSLBV01
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSLBV02
+ Compaq Network Teaming Driver
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSLOG01
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSLOG02
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSLOG03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPWTSNET01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSOFA01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSOFA02
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSPHR01
+ Compaq NetFlex-3 Driver, Version 5.0.1.18
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSPHR02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP04
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP05
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP07
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP08
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP09
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP10
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP11
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP12
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP13
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP14
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP15
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP16
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP17
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSAP18
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSEN01
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSHR01
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSHR02
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSSPR02
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSTC01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPWTSTC02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXADC01
+ Compaq Ethernet/Fast Ethernet Adapter/Module
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXBH01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPXBH02
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXBH03
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXBH04
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB00
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPXMB01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB02
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB03
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB04
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB05
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB06
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB07
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB08
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB09
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB10
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB11
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB12
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB13
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXMB14
+ HP Network Team #2
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEPXMB15
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXOWA01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXOWA02
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXPF01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEPXPF02
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQAPPARG01
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQAPPLAB01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.29.6.90
+ 172.24.57.16
+
+
+CEQAPPLIMS01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQAPPPORT01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.29.6.90
+ 172.24.57.16
+
+
+CEQAPPXP301
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQHOST01
+ HP NC7770 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7770 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQHOST02
+ HP NC7770 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQHOST03
+ HP NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7781 Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7170 Dual Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7170 Dual Gigabit Server Adapter #2
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7170 Dual Gigabit Server Adapter #3
+ 172.24.57.16
+ 172.29.6.90
+ HP NC7170 Dual Gigabit Server Adapter #4
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQHYPPR01
+ Compaq NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQHYPPR02
+ Compaq NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQHYPPR03
+ Compaq NC7781 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQRFLOG01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQSQL01
+ BASP Virtual Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQSQLLAB01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPCRY01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPCRY02
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPFNET01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPFNET02
+ AMD PCNET Family PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPFNET03
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPOGSM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPRSK01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPSAP01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPSDS01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVAPPSTLNT01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVNOTAPP01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEQVWEBCHP01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVWEBFRM01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQVWTSLOG01
+ VMware virtual ethernet interface
+ VMware virtual ethernet interface
+ 172.24.57.16
+ 172.29.6.50
+
+
+CEQWEB01
+ Network Teaming Intermediate Driver (NTID)
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQWEB06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQWTSSAP01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQWTSSAP02
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQWTSSAP03
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQWTSSAP04
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEQWTSSAP05
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETVAPPLR01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETVAPPLR02
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETVBUSSAP01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETVCRANTEST01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETVIEW01
+ HP NC7780 Gigabit Server Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETVWTSCFF01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETWEB06
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETWTSAIS01
+ Compaq Ethernet/FastEthernet or Gigabit NIC
+ 172.24.57.16
+ 172.29.6.90
+ 172.24.57.10
+
+
+CETWTSDRY01
+ Compaq Network Teaming Driver
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETWTSORA01
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETWTSSAP01
+ Network Teaming Intermediate Driver (NTID)
+ 172.24.57.16
+ 172.29.6.90
+
+
+CETWTSWMS01
+ Compaq NetFlex-3 Driver, Version 4.36
+ 172.24.57.16
+ 172.29.6.90
+
+
+CEDVWEBTDI01
+ VMware PCI Ethernet Adapter
+ 172.24.57.16
+ 172.29.6.90
+
+
+DC0004MOCAR01
+ HP Network Team #1
+ 172.16.25.11
+ 172.24.57.16
+
+
+DC0007NEHAS01
+ Compaq Network Team #1
+ 172.16.27.12
+ 172.24.57.16
+
+
+DC0010ARHUN01
+ Compaq Network Team #1
+ 172.16.29.8
+ 172.24.57.16
+
+
+DC0013KSJUN01
+ Compaq Network Team #1
+ 172.16.4.7
+ 172.24.57.16
+
+
+DC0014KSKAN01
+ Compaq Network Team #1
+ 17.16.32.11
+ 172.24.57.16
+
+
+DC0017COLON01
+ Compaq Network Team #1
+ 172.16.33.12
+ 172.24.57.16
+
+
+DC0018TXLUF01
+ HP Network Team #1
+ 172.16.230.22
+ 172.24.57.16
+
+
+DC0019IAMAS01
+ Compaq Network Team #1
+ 172.16.34.8
+ 172.24.57.16
+
+
+DC0022NEOMA01
+ Compaq Network Team #1
+ 172.16.37.17
+ 172.24.57.16
+
+
+DC0023INPER01
+ HP Network Team #1
+ 172.16.75.15
+ 172.24.57.16
+
+
+DC0025OHSID01
+ [3] HP Network Fault Tolerant Team
+ 172.30.36.37
+ 172.24.57.11
+
+
+DC0026ILSAI01
+ Compaq Network Team #1
+ 172.16.39.26
+ 172.24.57.16
+
+
+DC0027MNSAI01
+ Compaq Network Team #1
+ 172.16.40.7
+ 172.24.57.16
+
+
+DC0073KSOVE01
+ Compaq Network Team #1
+ 172.17.231.138
+ 172.24.57.16
+
+
+DC0075TXPLA01
+ Compaq Network Team #1
+ 172.16.15.6
+ 172.24.57.16
+
+
+DC0077MNEDE01
+ Compaq Network Team #1
+ 172.17.11.23
+ 172.24.57.16
+
+
+DC0087MATUR01
+ Compaq Network Team #1
+ 172.16.74.12
+ 172.24.57.16
+
+
+DC0088KYGRA01
+ Compaq Network Team #1
+ 172.17.6.14
+ 172.24.57.16
+
+
+DC0089MOKAN01
+ Compaq Network Team #1
+ 172.16.58.6
+ 172.24.57.16
+
+
+DC0096CALOS01
+ Compaq Network Team #1
+ 172.16.20.22
+ 172.24.57.16
+
+
+DC0105ALMON01
+ Compaq Network Team #1
+ 172.16.21.22
+ 172.29.6.90
+
+
+DC0112JATOK01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+DC0123ILSOU01
+ Compaq Network Team #1
+ 172.16.22.22
+ 172.24.57.16
+
+
+DC0130ININD01
+ Compaq Network Team #1
+ 172.17.19.22
+ 172.24.57.16
+
+
+DC0131WIMAY01
+ Compaq Network Team #1
+ 172.17.8.22
+ 172.24.57.16
+
+
+DC0132NJMOO01
+ Compaq Network Team #1
+ 172.17.1.22
+ 172.24.57.16
+
+
+DC0134MOSAI01
+ Compaq Network Team #1
+ 172.17.224.133
+ 172.24.57.16
+
+
+DC0139ARBAT01
+ [3] HP Network Fault Tolerant Team
+ 172.30.30.17
+ 172.24.57.16
+
+
+DC0141IACOU01
+ Compaq Network Team #1
+ 172.30.40.37
+ 172.24.57.16
+
+
+DC0142MOMAC01
+ HP Network Team #1
+ 172.30.42.14
+ 172.24.57.16
+
+
+DC0143MOMAR01
+ Compaq Network Team #1
+ 172.30.32.14
+ 172.24.57.16
+
+
+DC0150ARRUS01
+ Compaq Network Team #1
+ 172.30.38.14
+ 172.29.6.90
+
+
+DC0151OHTRO01
+ Compaq Network Team #1
+ 172.30.37.14
+ 172.24.57.16
+
+
+DC0154OHMAS01
+ Compaq Network Team #1
+ 172.17.227.138
+ 172.24.57.16
+
+
+DC0181ILCAR01
+ Compaq Network Team #1
+ 172.19.19.12
+ 172.24.57.16
+
+
+DC0182CAGIL01
+ [3] HP Network Fault Tolerant Team
+ 172.19.42.15
+ 172.24.57.11
+
+
+DC0184PAMAR01
+ Compaq Network Team #1
+ 172.24.184.11
+ 172.24.57.16
+
+
+DC0185CAMOD01
+ Compaq Network Team #1
+ 172.24.37.8
+ 172.24.57.16
+
+
+DC0199PRGUA01
+ Compaq Network Team #1
+ 172.21.3.7
+ 172.24.57.16
+
+
+DC0200NMLAS01
+ Compaq Network Team #1
+ 172.19.29.8
+ 172.24.57.16
+
+
+DC0212COCOM01
+ Compaq Network Team #1
+ 172.29.6.90
+ 172.24.57.16
+
+
+DC0214ALDEC01
+ Compaq Network Team #1
+ 172.24.173.62
+ 172.24.57.16
+
+
+DC0219CAHAN01
+ Compaq Network Team #1
+ 172.19.28.8
+ 172.24.57.16
+
+
+DC0220MNHAS01
+ Compaq Network Team #1
+ 172.24.179.11
+ 172.24.57.16
+
+
+DC0222CAKIN01
+ Compaq Network Team #1
+ 172.19.33.25
+ 172.24.57.16
+
+
+DC0226NEOMA01
+ HP Network Team #1
+ 172.29.6.50
+ 172.24.57.16
+
+
+DC0234NJCRA01
+ Compaq Network Team #1
+ 172.19.60.12
+ 172.24.57.16
+
+
+DC0260WACON01
+ Compaq Network Team #1
+ 147.207.61.41
+ 172.24.57.16
+
+
+DC0261ORHER01
+ Compaq Network Team #1
+ 147.207.41.79
+ 172.24.57.16
+
+
+DC0262MNPAR01
+ Compaq Network Team #1
+ 147.207.11.61
+ 172.24.57.16
+
+
+DC0264WAQUI01
+ Compaq Network Team #1
+ 147.207.91.72
+ 172.24.57.16
+
+
+DC0265WARIC01
+ Compaq Network Team #1
+ 147.207.51.74
+ 172.24.57.16
+
+
+DC0266IDAME01
+ Compaq Network Team #1
+ 147.207.31.49
+ 172.24.57.16
+
+
+DC0267ORBOA01
+ HP Network Team #1
+ 172.24.57.16
+ 127.207.71.38
+
+
+DC0272NCHOL01
+ Compaq Network Team #1
+ 147.207.121.60
+ 172.24.57.16
+
+
+DC0276WAPAS01
+ HP Network Team #1
+ 147.207.153.60
+ 172.24.57.16
+
+
+DC0280FLTAM01
+ Compaq Network Team #1
+ 147.207.140.14
+ 172.24.57.16
+
+
+DC0281IDTWI01
+ Compaq Network Team #1
+ 147.207.135.71
+ 172.24.57.16
+
+
+DC0282ORWES01
+ Compaq Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+DC0290MNLAK01
+ Compaq Network Team #1
+ 172.25.80.24
+ 172.24.57.16
+
+
+DC0291MNMAP01
+ Compaq Network Team #1
+ 172.17.12.30
+ 172.24.57.16
+
+
+DC0292ONMAR01
+ Compaq Network Team #1
+ 172.25.90.9
+ 172.24.57.16
+
+
+DC0295MNMOT01
+ Compaq Network Team #1
+ 172.25.54.14
+ 172.24.57.16
+
+
+DC0297ILROS01
+ Compaq Network Team #1
+ 172.25.47.237
+ 172.24.57.16
+
+
+DC0302MOTRE01
+ Compaq Network Team #1
+ 172.25.36.249
+ 172.24.57.16
+
+
+DC0308TXFOR01
+ Compaq Network Team #1
+ 172.25.41.180
+ 172.29.6.90
+
+
+DC0309IAHAM01
+ Compaq Network Team #1
+ 172.17.13.30
+ 172.24.57.16
+
+
+DC0316GASAV01
+ Compaq Network Team #1
+ 172.18.236.4
+ 172.24.57.16
+
+
+DC0410NCCHA01
+ HP Network Team #1
+ 172.17.227.5
+ 172.24.57.16
+
+
+DC0442WAKEN01
+ HP NC3163 Fast Ethernet NIC #2
+ 147.207.1.76
+ 172.24.57.10
+
+
+DC0444MNEDI01
+ Compaq Network Team #1
+ 172.17.10.27
+ 172.24.57.16
+
+
+DC0446OHMAR01
+ Compaq Network Team #1
+ 172.17.14.28
+ 172.24.57.16
+
+
+DC0448PAMIL01
+ [3] HP Network Fault Tolerant Team
+ 172.25.3.225
+ 172.24.57.16
+
+
+DC0454ILSCH01
+ HP Network Team #1
+ 172.17.107.145
+ 172.24.57.10
+
+
+DC0457NEOMA01
+ [3] HP Network Fault Tolerant Team
+ 172.29.6.90
+ 172.24.57.16
+
+
+DC0457NEOMA02
+ Compaq NC3163 Fast Ethernet NIC
+ 172.24.57.16
+ 172.29.6.90
+ 172.29.6.50
+ 172.24.57.11
+
+
+DC0457NEOMA03
+ HP Network Team #1
+ 172.29.7.136
+ 172.29.6.90
+
+
+DC0465NEOMA01
+ [3] HP Network Fault Tolerant Team
+ 172.24.57.16
+ 172.24.57.10
+
+
+DC0465NEOMA02
+ Compaq Network Team #1
+ 172.24.57.16
+ 172.24.94.20
+
+
+DC0465NEOMA03
+ HP Network Team #1
+ 172.24.57.22
+ 172.24.57.16
+
+
+DC0465NEOMA04
+ HP Network Team #1
+ 172.24.57.16
+ 172.24.41.15
+
+
+DC0465NEOMA05
+ BASP Virtual Adapter
+ 172.24.45.15
+ 172.23.57.16
+
+
+DC0465NEOMA07
+ Compaq Network Team #1
+ 172.24.55.19
+ 172.29.6.90
+
+
+DC0465NEOMA08
+ BASP Virtual Adapter
+ 172.24.57.23
+ 172.24.57.16
+
+
+DC0465NEOMA09
+ BASP Virtual Adapter
+ 172.24.57.24
+ 172.24.57.16
+
+
+DC0540TNHUM01
+ Compaq Network Team #1
+ 10.15.10.9
+ 172.24.57.16
+
+
+DC0544CAPLA01
+ Compaq Network Team #1
+ 10.15.28.26
+ 172.24.57.16
+
+
+DC0546TNMEM01
+ Compaq Network Team #1
+ 10.15.30.9
+ 172.24.57.16
+
+
+DC0548WIMEN01
+ Compaq Network Team #1
+ 10.15.4.18
+ 172.24.57.16
+
+
+DC0552CAHEL01
+ Compaq Network Team #1
+ 10.15.42.25
+ 172.24.57.16
+
+
+DC0553TNNEW01
+ HP Network Team #1
+ 10.15.68.9
+ 172.24.57.16
+
+
+DC0554TNNEW01
+ Compaq Network Team #1
+ 10.15.32.30
+ 172.24.57.16
+
+
+DC0558CAOAK01
+ Compaq Network Team #1
+ 10.15.37.24
+ 172.24.57.16
+
+
+DC0560INREN01
+ Compaq Network Team #1
+ 172.17.21.28
+ 172.24.57.16
+
+
+DC0574NELIN01
+ Compaq Network Team #1
+ 172.17.9.2
+ 172.24.57.16
+
+
+DC0577OHPER01
+ Compaq Network Team #1
+ 10.15.100.9
+ 172.24.57.16
+
+
+DC0581GASYL01
+ Compaq Network Team #1
+ 10.15.25.9
+ 172.24.57.16
+
+
+DC0584IAWAT01
+ HP Network Team #1
+ 172.24.57.16
+ 172.29.6.90
+
+
+DC0938IANOR01
+ Compaq Network Team #1
+ 172.24.183.21
+ 172.24.57.16
+
+
+DC0984CAIRV01
+ [3] HP Smart Switch Team
+ 10.100.2.40
+ 172.24.57.16
+
+
+DC0984CAIRV02
+ [3] HP Network Fault Tolerant Team
+ 10.100.2.42
+ 172.24.57.16
+
+
+DC1006NCGAR01
+ Compaq Network Team #1
+ 172.26.42.28
+ 172.24.57.16
+
+
+DC1007PAFOL01
+ Compaq Network Team #1
+ 172.26.43.30
+ 172.24.57.16
+
+
+DC1012NJTIN01
+ Compaq Network Team #1
+ 172.17.228.140
+ 172.24.57.16
+
+
+DC1018NYJER01
+ Compaq Network Team #1
+ 172.16.24.9
+ 172.24.57.16
+
+
+DC1054MNEDI01
+ [3] HP Network Fault Tolerant Team
+ 172.17.82.44
+ 172.24.57.16
+
+
+DC1058NEOMA01
+ HP Network Team #1
+ 172.18.172.190
+ 172.29.6.90
+
+
+DC1061ONNIA01
+ Compaq Network Team #1
+ 172.25.94.12
+ 172.24.57.16
+
+
+DC1075CAFRE01
+ Compaq Network Team #1
+ 172.26.47.30
+ 172.24.57.16
+
+
+DC1076MOSAI01
+ Compaq Network Team #1
+ 172.26.49.30
+ 172.24.57.16
+
+
+DC1084TXSAN01
+ Compaq Network Team #1
+ 172.17.228.6
+ 172.24.57.16
+
+
+DC1694QBBOI01
+ Compaq Network Team #1
+ 172.25.22.9
+ 172.24.57.16
+
+
+DC1695IDEAG01
+ Compaq Network Team #1
+ 147.207.251.72
+ 172.24.57.16
+
+
+DC1716ABTAB01
+ HP Network Team #1
+ 147.207.171.60
+ 172.24.57.16
+ 172.29.6.90
+
+
+DC1717WAPAS01
+ HP Network Team #1
+ 147.207.81.40
+ 172.24.57.16
+ 172.29.6.90
+
+
+DC1718CACOM01
+ Compaq Network Team #1
+ 147.207.244.9
+ 172.24.57.16
+
+
+DC1736CAPLE01
+ Compaq Network Team #1
+ 172.17.226.22
+ 172.24.57.16
+
+
+DC1752CAMOD01
+ Compaq Network Team #1
+ 172.17.132.12
+ 172.24.57.16
+
+
+DC1765ARBEN01
+ Compaq Network Team #1
+ 172.17.223.40
+ 172.24.57.16
+
+
+DC1772MXIRA01
+ HP Network Team #1
+ 172.25.40.7
+ 172.24.57.16
+
+
+DC1786AROZA01
+ HP Network Team #1
+ 172.16.17.16
+ 172.24.57.10
+
+
+DC1834NYSTE01
+ AMD PCNET Family PCI Ethernet Adapter
+ 172.17.108.13
+ 172.24.57.16
+
+
+DC1838NEOMA01
+ HP Network Team #1
+ 172.17.231.6
+ 172.29.6.90
+
+
+DC1847FLTAM01
+ HP Network Team #1
+ 172.17.229.9
+ 172.29.6.90
+
+
+DC1850MAMAR01
+ HP Network Team #1
+ 172.17.229.137
+ 172.29.6.90
+
+
+DC1927ILNAP01
+ HP Network Team #1
+ 172.16.82.11
+ 172.24.57.16
+
+
+DC1927ILNAP02
+ HP Network Team #1
+ 172.16.82.21
+ 172.29.6.90
+
+
+DC1928NEOMA01
+ HP Network Team #1
+ 172.24.57.16
+ 172.17.120.36
+
+
+DC1928NEOMA02
+ HP Network Team #1
+ 172.24.57.16
+ 172.17.120.37
+
+
+DC1938MXMEX01
+ HP Network Team #1
+ 172.25.43.7
+ 172.29.6.90
+
+
